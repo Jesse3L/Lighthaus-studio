@@ -581,7 +581,7 @@ export function getServiceArea(slug: string) {
 }
 
 const EXISTING_PAGES: Record<string, string> = {
-  "real-estate-photography-clovis-nm": "Clovis, NM",
+  "real-estate-photography-clovis-nm": "Clovis real estate photography",
   "real-estate-photography-lubbock-tx": "Lubbock real estate photography",
   "airbnb-photography-lubbock-tx-clovis-nm": "Airbnb photography",
 };

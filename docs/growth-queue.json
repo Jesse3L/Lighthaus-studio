@@ -17,11 +17,27 @@
       "result": "Lubbock page: meta trimmed to 157, new sections (Texas Tech and out-of-town buyers, shoot prep, service and guide links), Ransom Canyon/Idalou/New Deal added, duplicate FAQ and 'leading studio' claim removed, em dashes removed. Town pages now link to it with the anchor 'Lubbock real estate photography' (Muleshoe added); all 6 service pages link to it. Home and Muleshoe pages left alone since they now rank #7 and #5 for Lubbock queries."
     },
     {
+      "id": "clovis-page-strength",
+      "title": "Make the Clovis page the page Google ranks for Clovis searches",
+      "type": "fix",
+      "keyword": "real estate photographer clovis nm",
+      "why": "Ubersuggest rank tracking 2026-12-02 (Clovis 1022519): 'real estate photographer clovis nm' #81 on the home page and the Clovis page itself not ranking; 'real estate photography clovis nm' #4 on a portfolio page. Vercel Web Analytics: 0 visits to the Clovis page in the last 30 days. Page had a 218-character meta, turnaround and package claims that contradicted lib/business.ts, FAQ schema that did not match the visible FAQ, light-theme classes that made headings nearly invisible on the dark site, and no links to service pages, guides, or Clovis portfolio shoots.",
+      "status": "done",
+      "date": "2026-12-03",
+      "pr": null,
+      "urls": [
+        "/real-estate-photography-clovis-nm"
+      ],
+      "keyword_numbers": "real estate photographer clovis nm: 0 (US), SD 4; real estate photography clovis nm: 0 (Clovis), SD 4; photographers in clovis nm: 50/mo (US), SD 22 (checked 2026-12-03)",
+      "source": "ubersuggest rank tracking + vercel analytics",
+      "result": "Title, H1 and URL kept. Meta 156; facts corrected to lib/business.ts (photos 48h, video and 3D 72h, what each package includes); new sections: which package fits a Clovis listing, recent Clovis shoots (4 portfolio links), services and guides block; 8 FAQs rendered from the same list as the FAQPage schema; em dashes removed; unverifiable claims removed; page restyled to the site's dark theme. Six service pages now link to it, and town pages use the anchor 'Clovis real estate photography'."
+    },
+    {
       "id": "gsc-unindexed-pages",
       "title": "Get the 20 'Discovered - currently not indexed' pages indexed",
       "type": "fix",
-      "why": "Search Console on 2026-11-24: 17 indexed, 20 discovered but not indexed (about, agents, contact, portfolio and most portfolio/agent detail pages, Lubbock page), 3 redirects. The 2026-11-24 update added content to the portfolio/agent pages. Check the Pages report each run; for pages still not indexed, strengthen internal links (home page portfolio preview, town pages linking to their local portfolio shoots) and request indexing for up to 5 per run.",
-      "status": "todo"
+      "why": "Search Console on 2026-11-24: 17 indexed, 20 discovered but not indexed (about, agents, contact, portfolio and most portfolio/agent detail pages, Lubbock page), 3 redirects. The 2026-11-24 update added content to the portfolio/agent pages. Check the Pages report each run; for pages still not indexed, strengthen internal links (home page portfolio preview, town pages linking to their local portfolio shoots) and request indexing for up to 5 per run. 2026-12-03: scheduled runs have no Search Console access, so checking the Pages report and requesting indexing has to be done by Jesse. The internal-linking half is queued as thin-index-pages; the Clovis fix added links to 4 Clovis portfolio pages.",
+      "status": "needs-jesse"
     },
     {
       "id": "lubbock-travel-fee-wording",
@@ -29,6 +45,45 @@
       "type": "needs-jesse",
       "why": "The Lubbock page says no travel fee 'inside Lubbock city limits, including Wolfforth, Slaton, and Shallowater' and 'listings more than 20 miles outside Lubbock proper may carry a modest travel quote'. Wolfforth, Slaton and Shallowater are outside city limits, and lib/business.ts only says no fee 'in Lubbock and Plainview'. Question for Jesse/Natalie: are Wolfforth, Slaton, Shallowater, Ransom Canyon and Idalou no-fee? Then the page copy can be made consistent (policy change, so not done automatically).",
       "status": "needs-jesse"
+    },
+    {
+      "id": "amarillo-page-strength",
+      "title": "Make the Amarillo page the page Google ranks for Amarillo searches",
+      "type": "fix",
+      "keyword": "real estate photographer amarillo tx",
+      "volume": 10,
+      "sd": 5,
+      "variants": [
+        "real estate photography amarillo (0 / 4)",
+        "matterport amarillo (0 / 17)",
+        "airbnb photography amarillo (0 / 12)"
+      ],
+      "why": "Ubersuggest rank tracking 2026-12-02 (Amarillo 1026182): 'real estate photographer amarillo tx' #23 and 'real estate photography amarillo' #25 land on /photography-for-real-estate-agents, while /real-estate-photography-amarillo-tx does not rank. Same pattern the Lubbock and Clovis fixes solved: strengthen the Amarillo page with Amarillo-only content, link it from service pages with a descriptive anchor. Travel to Amarillo is a flat fee quoted up front; never state an amount.",
+      "status": "todo",
+      "source": "ubersuggest",
+      "keyword_checked": "2026-12-03"
+    },
+    {
+      "id": "town-meta-descriptions",
+      "title": "Trim town page meta descriptions to 140-160 characters",
+      "type": "fix",
+      "keyword": "town pages (real estate photographer <town>)",
+      "volume": 0,
+      "sd": 4,
+      "why": "All 11 town pages in lib/service-areas.ts have meta descriptions of 173 to 190 characters, so Google cuts them. Rewrite each to 140-160 without touching titles, H1s or intros (Muleshoe, Littlefield, Plainview, Canyon and Hereford rank top 5 for their towns).",
+      "status": "todo",
+      "source": "repo check 2026-12-03"
+    },
+    {
+      "id": "thin-index-pages",
+      "title": "Add useful copy to /guides, /portfolio and /agents (thin-content flags)",
+      "type": "fix",
+      "keyword": "real estate photography guides / portfolio",
+      "volume": 0,
+      "sd": 4,
+      "why": "Monthly check 2026-12-03. Ubersuggest site audit (2026-12-02, score 95) flags /portfolio (90 words), /guides (110), /agents (116) and /agents/alyssa-leal (199) as low word count; Search Console showed portfolio and agent pages as discovered but not indexed. Add a short, specific intro to each index (who it is for, what to look at, links to the town and service pages) without changing the page layouts. /agents copy must not invent agent names or endorsements.",
+      "status": "todo",
+      "source": "ubersuggest site audit + monthly check"
     },
     {
       "id": "virtual-staging-guide",
@@ -60,16 +115,28 @@
       "title": "Guide: selling a home before a PCS move from Cannon AFB",
       "type": "guide",
       "keyword": "selling house before pcs",
-      "why": "Ubersuggest's suggested topic for this project. Cannon AFB relocation agents are a core client group. Check variants with keyword_overview first; if all are zero, still build it as a local trust page and link from the Cannon AFB town page.",
-      "status": "todo"
+      "why": "Ubersuggest's suggested topic for this project. Cannon AFB relocation agents are a core client group. Check variants with keyword_overview first; if all are zero, still build it as a local trust page and link from the Cannon AFB town page. Overlap check: /real-estate-photography-cannon-afb-nm already covers PCS listings; build only if the guide gives sellers something that page does not (timeline, what to do before movers arrive).",
+      "status": "todo",
+      "volume": 0,
+      "sd": 4,
+      "variants": [
+        "selling a house during pcs (0 / 4)"
+      ],
+      "keyword_checked": "2026-12-03"
     },
     {
       "id": "home-photo-prep-checklist",
       "title": "Guide: how to prepare a home for real estate photos (seller checklist)",
       "type": "guide",
-      "keyword": "how to prepare for real estate photos",
+      "keyword": "real estate photography checklist",
       "why": "Agents send this to sellers before every shoot, which earns repeat visits and links. The site promises a prep checklist when you book; this makes it public. Check volume of variants first.",
-      "status": "todo"
+      "status": "todo",
+      "volume": 50,
+      "sd": 11,
+      "variants": [
+        "how to prepare for real estate photos (10 / 12)"
+      ],
+      "keyword_checked": "2026-12-03"
     },
     {
       "id": "matterport-vs-zillow-guide",
@@ -77,15 +144,27 @@
       "type": "guide",
       "keyword": "matterport vs zillow 3d tour",
       "why": "Tracked keyword and an Ubersuggest suggested topic. Supports the Matterport service page. Verify Zillow 3D Home facts on zillow.com before writing.",
-      "status": "todo"
+      "status": "todo",
+      "volume": 0,
+      "sd": 4,
+      "variants": [
+        "zillow 3d tour (1,300 / 36, mostly navigational)"
+      ],
+      "keyword_checked": "2026-12-03"
     },
     {
       "id": "vrbo-photo-guide",
       "title": "Guide: VRBO listing photos, what VRBO asks for and what gets bookings",
       "type": "guide",
-      "keyword": "vrbo listing photos",
-      "why": "Tracked keyword. Verify VRBO's own photo guidance on vrbo.com before writing; never state a requirement from memory.",
-      "status": "todo"
+      "keyword": "vrbo photography",
+      "why": "Tracked keyword. Verify VRBO's own photo guidance on vrbo.com before writing; never state a requirement from memory. Check overlap with /guides/airbnb-vrbo-photography-tips first; if it already serves this intent, improve that guide instead.",
+      "status": "todo",
+      "volume": 20,
+      "sd": 23,
+      "variants": [
+        "vrbo listing photos (0 / 12)"
+      ],
+      "keyword_checked": "2026-12-03"
     },
     {
       "id": "is-it-worth-it-guide",
@@ -93,7 +172,13 @@
       "type": "guide",
       "keyword": "is real estate photography worth it",
       "why": "Tracked keyword, sellers and new agents search it. No invented statistics; only cite studies you can open and link.",
-      "status": "todo"
+      "status": "todo",
+      "volume": 0,
+      "sd": 4,
+      "variants": [
+        "is professional real estate photography worth it (0 / 4)"
+      ],
+      "keyword_checked": "2026-12-03"
     }
   ]
 }
