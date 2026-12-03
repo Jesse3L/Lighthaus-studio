@@ -24,7 +24,7 @@
       "why": "Ubersuggest rank tracking 2026-12-02 (Clovis 1022519): 'real estate photographer clovis nm' #81 on the home page and the Clovis page itself not ranking; 'real estate photography clovis nm' #4 on a portfolio page. Vercel Web Analytics: 0 visits to the Clovis page in the last 30 days. Page had a 218-character meta, turnaround and package claims that contradicted lib/business.ts, FAQ schema that did not match the visible FAQ, light-theme classes that made headings nearly invisible on the dark site, and no links to service pages, guides, or Clovis portfolio shoots.",
       "status": "done",
       "date": "2026-12-03",
-      "pr": null,
+      "pr": 6,
       "urls": [
         "/real-estate-photography-clovis-nm"
       ],
