@@ -2,91 +2,67 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { NearbyAreas } from "@/components/shared/NearbyAreas";
 
+const DESCRIPTION =
+  "Clovis NM real estate photographer for agents, hosts, and landlords. HDR photos, drone, Matterport 3D tours, and video. No travel fee in Clovis or Portales.";
+
 export const metadata: Metadata = {
   title: "Real Estate Photographer Clovis NM | Lighthaus Studio",
-  description:
-    "Real estate photographer serving Clovis NM, Portales NM, and Cannon AFB. HDR listing photos, Matterport 3D virtual tours, aerial drone photography, and walk-through video. MLS-ready files in 48 hours. Packages start at $199.",
+  description: DESCRIPTION,
   alternates: {
     canonical: "/real-estate-photography-clovis-nm",
   },
   openGraph: {
     title: "Real Estate Photographer Clovis NM | Lighthaus Studio",
-    description:
-      "Real estate photographer serving Clovis NM, Portales NM, and Cannon AFB. HDR listing photos, Matterport 3D virtual tours, aerial drone photography, and walk-through video. MLS-ready files in 48 hours. Packages start at $199.",
+    description: DESCRIPTION,
     type: "website",
   },
 };
+
+// Visible FAQ and FAQPage schema come from the same list so they always match.
+const FAQS: { q: string; a: string }[] = [
+  {
+    q: "Who photographs real estate listings in Clovis NM?",
+    a: "Lighthaus Studio photographs listings in Clovis, Portales, Cannon AFB, and the towns around them. Owner-operator Natalie shoots, edits, and delivers every listing herself: HDR photos, Matterport 3D tours, FAA Part 107 drone aerials, and walk-through video. Photos are delivered within 48 hours, video and 3D tours within 72 hours.",
+  },
+  {
+    q: "What does real estate photography cost in Clovis?",
+    a: "Base is $199 for 20 to 25 HDR photos. Pro is $275 and adds drone aerials, a Matterport 3D tour, and a 2D floor plan. Ultimate is $350 and adds a 60 to 90 second walk-through video with a vertical cut. Commercial shoots start at $250. There is no travel fee anywhere in Clovis.",
+  },
+  {
+    q: "Do you offer Matterport 3D tours in Clovis and Portales?",
+    a: "Yes. Tours are captured on a Matterport Pro3 and come with a 2D floor plan from the same scan. They are part of the Pro and Ultimate packages and are delivered within 72 hours.",
+  },
+  {
+    q: "Can you fly a drone near Cannon AFB?",
+    a: "Parts of the Clovis area sit inside controlled airspace around Cannon Air Force Base. Natalie flies under an FAA Part 107 remote pilot certificate and checks the airspace for every address before the shoot, then gets the authorization the FAA requires.",
+  },
+  {
+    q: "Can you shoot a Clovis listing and a Portales listing on the same day?",
+    a: "Yes. Portales is about 20 minutes south on US-70, so a morning shoot in Clovis and an afternoon shoot in Portales is a normal day. Neither carries a travel fee.",
+  },
+  {
+    q: "How far ahead should I book to list on a Monday?",
+    a: "Photos come back within 48 hours, so a shoot by Thursday puts them in your hands before the weekend. Video and 3D tours take up to 72 hours, so book those a day earlier. If your timeline is tighter, call or text and Natalie will tell you honestly whether it can be done.",
+  },
+  {
+    q: "Do you charge travel for towns outside Clovis?",
+    a: "Not within 60 miles of Clovis or Muleshoe. That covers Portales, Cannon AFB, Texico, Farwell, Melrose, and Friona. Farther out, like Tucumcari or Hereford, there is a flat travel fee and you get the exact amount before you book.",
+  },
+  {
+    q: "Do you photograph rent houses and Airbnbs in Clovis?",
+    a: "Yes. We photograph rent houses and duplexes for landlords, including homes rented to families moving to Cannon, and Airbnb and VRBO listings for short-term rental hosts. See the rental property and Airbnb pages for what each shoot covers.",
+  },
+];
 
 const clovisFaqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "@id": "https://www.lighthausstudio.com/real-estate-photography-clovis-nm#faq",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Who is the best real estate photographer in Clovis NM?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Lighthaus Studio is a real estate photographer based in Muleshoe, TX — about 35 minutes from Clovis, NM. Owner-operator Natalie shoots, edits, and delivers every listing herself. Services include HDR interior photography, Matterport 3D virtual tours, aerial drone photography, and walk-through video. Files are delivered within 48 hours."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you offer 3D virtual tours in Clovis NM?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Lighthaus Studio offers Matterport 3D virtual tours for listings in Clovis NM and Portales NM. Tours are captured with a Matterport Pro3 and hosted on a shareable link. Ideal for out-of-state buyers and Cannon AFB PCS relocation listings."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you offer aerial drone photography in Clovis NM?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Lighthaus Studio provides FAA Part 107 licensed aerial drone photography and video for listings in Clovis, Portales, Texico, Melrose, and surrounding Eastern New Mexico. Especially useful for acreage, agricultural, and large-lot listings."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you cover both Clovis and Portales in the same shoot day?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Portales is 20 minutes south of Clovis, so we schedule two shoots on the same day regularly. No extra trip fee between the two towns."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work with Cannon AFB relocation listings?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, often. For PCS listings we recommend the Matterport tour and floor plan at minimum, because most of your buyer pool is shopping from another state and needs to measure rooms before they can decide."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How fast can you turn a shoot around for a Monday listing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Shoot on Friday or Saturday, deliver by Sunday night, live Monday. If the timeline is tighter than 48 hours, ask and we will tell you honestly whether we can hit it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does a full Clovis listing package cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Packages start at $199. Most Clovis and Portales agents book the middle tier that includes HDR photos, drone, video, and the Matterport tour. Full pricing is on the pricing page."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you travel outside Clovis and Portales?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, within a 60-mile radius of Clovis at no trip charge. That covers Melrose, Texico, Farwell, Muleshoe, and most of the small towns along US-60 and US-84. Farther out, ask and we will quote travel."
-      }
-    }
-  ]
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
 };
 
 const breadcrumbSchema = {
@@ -128,8 +104,87 @@ const serviceSchema = {
   },
   url: "https://www.lighthausstudio.com/real-estate-photography-clovis-nm",
   description:
-    "HDR real estate photography, 3D Matterport tours, video walk-throughs, and FAA Part 107 drone coverage for listings in Clovis, Portales, and the surrounding Eastern New Mexico market.",
+    "HDR real estate photography, Matterport 3D tours, video walk-throughs, and FAA Part 107 drone coverage for listings in Clovis, Portales, and the surrounding eastern New Mexico market.",
 };
+
+const PACKAGE_FIT = [
+  {
+    listing: "In-town resale or starter home",
+    pick: "Base, $199",
+    why: "20 to 25 HDR photos covering every key room and the front of the house, MLS-sized and back within 48 hours. Enough for a buyer who can drive by this weekend.",
+  },
+  {
+    listing: "Cannon PCS listing or any buyer shopping from out of state",
+    pick: "Pro, $275",
+    why: "Adds the Matterport 3D tour, a 2D floor plan from the scan, and drone aerials. The tour and floor plan answer the questions a remote buyer would otherwise ask on a video call.",
+  },
+  {
+    listing: "Acreage, farm and ranch ground, or a higher-end East Clovis home",
+    pick: "Ultimate, $350",
+    why: "Everything in Pro plus a 60 to 90 second walk-through video with drone and interior footage, and a vertical cut for Reels and TikTok. Video shows the land and the approach in a way stills can't.",
+  },
+  {
+    listing: "Restaurant, retail, office, or shop building",
+    pick: "Commercial, from $250",
+    why: "Commercial Basic covers interiors, exteriors, and a floor plan, with photos in 48 hours. Commercial Premier, from $350, adds drone, a Matterport 3D tour, and detail shots of signage and finishes.",
+  },
+];
+
+const CLOVIS_SHOOTS = [
+  {
+    href: "/portfolio/clovis-country-road-home",
+    title: "Clovis country road home",
+    note: "HDR photos of a country home exterior and its renovated interior.",
+  },
+  {
+    href: "/portfolio/clovis-residential-home",
+    title: "Clovis residential home",
+    note: "HDR photos plus a Matterport 3D walk-through.",
+  },
+  {
+    href: "/portfolio/yucca-ave-clovis-residential-home",
+    title: "Yucca Ave home",
+    note: "A single-story brick home with modern updates.",
+  },
+  {
+    href: "/portfolio/clovis-commercial-property-on-prince-st",
+    title: "Commercial property on Prince St",
+    note: "A restaurant building with parking and signage, shot for a commercial listing.",
+  },
+];
+
+const SERVICE_LINKS = [
+  {
+    href: "/matterport-3d-tours-lubbock-tx-clovis-nm",
+    label: "Matterport 3D tours in Clovis",
+    note: "Pro3 scans with a floor plan, delivered within 72 hours.",
+  },
+  {
+    href: "/drone-photography-lubbock-tx-clovis-nm",
+    label: "Drone photography",
+    note: "Part 107 aerials for acreage, farm ground, and big lots.",
+  },
+  {
+    href: "/real-estate-video-lubbock-tx-clovis-nm",
+    label: "Walk-through video",
+    note: "60 to 90 seconds with a vertical cut for social.",
+  },
+  {
+    href: "/rental-property-photography-lubbock-tx-clovis-nm",
+    label: "Rent house photos",
+    note: "For landlords and property managers near the base and ENMU.",
+  },
+  {
+    href: "/airbnb-photography-lubbock-tx-clovis-nm",
+    label: "Airbnb and VRBO photos",
+    note: "Styled coverage for short-term rental hosts.",
+  },
+  {
+    href: "/photography-for-real-estate-agents",
+    label: "Teams and brokerages",
+    note: "10 to 15% off bulk and multi-property work.",
+  },
+];
 
 export default function ClovisPage() {
   return (
@@ -145,25 +200,25 @@ export default function ClovisPage() {
 
       {/* HERO */}
       <section className="px-6 py-20 md:py-28 max-w-5xl mx-auto">
-        <p className="text-sm uppercase tracking-widest text-neutral-500 mb-4">
-          Clovis NM Real Estate Photographer — Serving Clovis, Portales, Cannon AFB & Eastern New Mexico
+        <p className="text-sm uppercase tracking-widest text-neutral-400 mb-4">
+          Clovis NM real estate photographer serving Clovis, Portales, Cannon AFB, and eastern New Mexico
         </p>
         <h1 className="text-4xl md:text-6xl font-semibold tracking-tight mb-6">
           Real Estate Photographer in Clovis, NM
         </h1>
-        <p className="text-lg md:text-xl text-neutral-700 max-w-3xl mb-8">
-          HDR listing photos, Matterport 3D virtual tours, aerial drone photography, and walk-through video for agents in Clovis NM, Portales NM, and Cannon AFB. MLS-ready files delivered inside 48 hours. Packages start at $199.
+        <p className="text-lg md:text-xl text-neutral-300 max-w-3xl mb-8">
+          HDR listing photos, Matterport 3D virtual tours, aerial drone photography, and walk-through video for agents in Clovis NM, Portales NM, and Cannon AFB. Photos are delivered within 48 hours, video and 3D tours within 72. Packages start at $199.
         </p>
         <div className="flex flex-wrap gap-4">
           <Link
             href="/contact"
-            className="inline-block px-8 py-4 bg-black text-white font-medium rounded hover:bg-neutral-800"
+            className="inline-block px-8 py-4 bg-accent text-accent-foreground font-semibold rounded hover:bg-accent-hover"
           >
             Book Your Clovis Shoot
           </Link>
           <Link
             href="/pricing"
-            className="inline-block px-8 py-4 border border-black text-black font-medium rounded hover:bg-neutral-100"
+            className="inline-block px-8 py-4 border border-neutral-600 text-neutral-50 font-medium rounded hover:bg-neutral-900"
           >
             See Packages and Pricing
           </Link>
@@ -171,28 +226,30 @@ export default function ClovisPage() {
       </section>
 
       {/* TRUST STRIP */}
-      <section className="px-6 py-12 bg-neutral-50">
+      <section className="px-6 py-12 border-y border-neutral-800 bg-neutral-900">
         <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
           <div>
-            <p className="text-3xl font-semibold mb-2">48 hours</p>
-            <p className="text-neutral-700">
-              Photos, video, and Matterport tours delivered within 48 hours of the
-              shoot, so your listing can go live before the weekend showings.
+            <p className="text-3xl font-semibold mb-2 text-neutral-50">48 hours</p>
+            <p className="text-neutral-300">
+              Photos are back within 48 hours of the shoot. Video and Matterport
+              tours follow within 72 hours, so you can plan the go-live date
+              instead of guessing.
             </p>
           </div>
           <div>
-            <p className="text-3xl font-semibold mb-2">Clovis + Portales</p>
-            <p className="text-neutral-700">
-              One photographer covering both sides of the state line. No extra trip
-              charge between Clovis, Portales, Melrose, Muleshoe, and Cannon AFB
-              housing referrals.
+            <p className="text-3xl font-semibold mb-2 text-neutral-50">No travel fee</p>
+            <p className="text-neutral-300">
+              Clovis, Portales, Cannon AFB, Texico, Farwell, and Melrose are all
+              inside the 60-mile no-travel-fee zone. One photographer on both
+              sides of the state line.
             </p>
           </div>
           <div>
-            <p className="text-3xl font-semibold mb-2">Agent-first workflow</p>
-            <p className="text-neutral-700">
-              Branded MLS-ready sizes, social-ready verticals, and a link you can send
-              to buyers the same day. No portal logins, no watermarks, no rework.
+            <p className="text-3xl font-semibold mb-2 text-neutral-50">One photographer</p>
+            <p className="text-neutral-300">
+              Natalie shoots and edits every listing, so your photos look the
+              same from one listing to the next. Files come MLS-sized and
+              print-ready.
             </p>
           </div>
         </div>
@@ -200,213 +257,256 @@ export default function ClovisPage() {
 
       {/* SERVICES */}
       <section className="px-6 py-20 max-w-5xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-semibold mb-4">
+        <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-4">
           Real estate media services for Clovis NM listings
         </h2>
-        <p className="text-neutral-700 mb-10 max-w-3xl">
-          Every package is built around how Eastern New Mexico buyers actually search.
-          A lot of out-of-state military families never see your listing in person
-          before they make an offer — the visuals have to do the walkthrough for you.
-          Whether you need listing photos, a 3D virtual tour, drone aerials, or all of
-          the above, we cover the full Clovis NM real estate media stack in one shoot.
+        <p className="text-neutral-300 mb-10 max-w-3xl">
+          A lot of Clovis buyers never see the house in person before they make
+          an offer, especially military families moving to Cannon. The photos,
+          tour, and video have to do the walk-through for you. One visit of 60
+          to 90 minutes covers photos, drone, the 3D scan, and video for most
+          homes.
         </p>
 
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="border border-neutral-200 p-6 rounded">
-            <h3 className="text-xl font-semibold mb-2">HDR listing photos — Clovis NM</h3>
-            <p className="text-neutral-700">
-              Hand-blended HDR frames that hold window detail on Clovis&apos; bright
-              west-facing exposures without blowing out. Shot on a leveled tripod so
-              the verticals stay vertical and the floors read flat. MLS-ready file
-              sizes delivered with every package.
+          <div className="border border-neutral-700 p-6 rounded">
+            <h3 className="text-neutral-50 text-xl font-semibold mb-2">HDR listing photos</h3>
+            <p className="text-neutral-300">
+              Hand-blended HDR frames that hold window detail on bright
+              west-facing rooms without blowing out. Shot on a leveled tripod so
+              walls stay straight and floors read flat. Every package includes
+              MLS-sized files.
             </p>
           </div>
-          <div className="border border-neutral-200 p-6 rounded">
-            <h3 className="text-xl font-semibold mb-2">3D virtual tours — Clovis NM</h3>
-            <p className="text-neutral-700">
-              Matterport 3D virtual tours captured with a Matterport Pro3 so a PCS
-              buyer stationed at Cannon can walk your listing from anywhere in the
-              world at 2 a.m. and still measure a bedroom before their in-person
-              window closes.
+          <div className="border border-neutral-700 p-6 rounded">
+            <h3 className="text-neutral-50 text-xl font-semibold mb-2">3D virtual tours</h3>
+            <p className="text-neutral-300">
+              <Link href="/matterport-3d-tours-lubbock-tx-clovis-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">Matterport 3D tours</Link>{" "}
+              captured on a Matterport Pro3, so a buyer with orders to Cannon can
+              walk the house from another state and measure a bedroom before
+              they ever fly in.
             </p>
           </div>
-          <div className="border border-neutral-200 p-6 rounded">
-            <h3 className="text-xl font-semibold mb-2">Walk-through video</h3>
-            <p className="text-neutral-700">
-              Stabilized video tours edited for MLS, Zillow, and your social feeds.
-              Vertical cuts included at no extra charge because short-form is where
-              most Clovis buyers scroll first.
+          <div className="border border-neutral-700 p-6 rounded">
+            <h3 className="text-neutral-50 text-xl font-semibold mb-2">Walk-through video</h3>
+            <p className="text-neutral-300">
+              A stabilized{" "}
+              <Link href="/real-estate-video-lubbock-tx-clovis-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">60 to 90 second walk-through video</Link>{" "}
+              with drone and interior footage, plus a vertical cut for Reels and
+              TikTok. It comes with the Ultimate package.
             </p>
           </div>
-          <div className="border border-neutral-200 p-6 rounded">
-            <h3 className="text-xl font-semibold mb-2">Aerial drone photography — Clovis NM</h3>
-            <p className="text-neutral-700">
-              FAA Part 107 licensed aerial drone photography and video for acreage
-              listings west of Clovis, agricultural property around Melrose and Texico,
-              and larger lots in Portales where lot size is the whole story.
+          <div className="border border-neutral-700 p-6 rounded">
+            <h3 className="text-neutral-50 text-xl font-semibold mb-2">Aerial drone photography</h3>
+            <p className="text-neutral-300">
+              <Link href="/drone-photography-lubbock-tx-clovis-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">FAA Part 107 drone aerials</Link>{" "}
+              for acreage west of Clovis, farm ground around Melrose and Texico,
+              and big lots in Portales where the land is the selling point.
             </p>
           </div>
-          <div className="border border-neutral-200 p-6 rounded md:col-span-2">
-            <h3 className="text-xl font-semibold mb-2">Floor plans</h3>
-            <p className="text-neutral-700">
-              Clean schematic floor plans with room dimensions, pulled from the
-              Matterport scan so the numbers match the tour. Helpful for relocating
-              families comparing two homes at once without a second walkthrough.
+          <div className="border border-neutral-700 p-6 rounded md:col-span-2">
+            <h3 className="text-neutral-50 text-xl font-semibold mb-2">Floor plans</h3>
+            <p className="text-neutral-300">
+              A 2D floor plan pulled from the Matterport scan, so the room sizes
+              match the tour. Helpful for relocating families comparing two
+              homes without a second walk-through.
             </p>
           </div>
         </div>
       </section>
 
-      {/* NEIGHBORHOODS */}
-      <section className="px-6 py-20 bg-neutral-50">
+      {/* PACKAGE FIT */}
+      <section className="px-6 py-20 border-y border-neutral-800 bg-neutral-900">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-semibold mb-4">
-            Neighborhoods and areas we cover around Clovis
+          <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-4">
+            Which package fits your Clovis listing
           </h2>
-          <p className="text-neutral-700 mb-10 max-w-3xl">
-            We drive these streets. The lighting changes by zip code and the buyer
-            profile changes by subdivision, so the shoot plan changes with them.
+          <p className="text-neutral-300 mb-10 max-w-3xl">
+            Pick by who the buyer is and where they are shopping from, not by
+            the size of the house. There is no travel fee in Clovis on any of
+            these.
           </p>
-
-          <div className="grid md:grid-cols-2 gap-10">
-            <div>
-              <h3 className="text-xl font-semibold mb-3">Established Clovis</h3>
-              <p className="text-neutral-700 mb-3">
-                Colonial Park near Hillcrest Park, Raintree along the Clovis Municipal
-                Golf Course, and the Norris area hold most of the upper-mid
-                single-family inventory. Tree coverage is heavier here, so interior
-                shoots need more fill light than newer builds on the east side.
-              </p>
-              <p className="text-neutral-700">
-                Mesa, Zia, and Sandzen cover the family-home and first-time-buyer tier.
-                These homes photograph best with tighter interior framing that hides
-                lot-line fences and shows the room flow a young family actually cares
-                about.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold mb-3">East and southeast Clovis</h3>
-              <p className="text-neutral-700 mb-3">
-                East Clovis holds most of the newer inventory and the highest median
-                prices in the city. Exterior hero shots work best in the first two
-                hours after sunrise before the prairie wind kicks up and the dust
-                starts showing in the images.
-              </p>
-              <p className="text-neutral-700">
-                Southeast Clovis is where the affordability lives and where a lot of
-                Cannon families start their search. For these listings we lean hard on
-                room-by-room clarity and the Matterport tour, because the buyer is
-                usually out of state.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold mb-3">Cannon AFB corridor</h3>
-              <p className="text-neutral-700">
-                Cannon Air Force Base sits about 7.5 miles west of Clovis on US-84.
-                The 27th Special Operations Wing drives constant PCS turnover, which
-                means a steady flow of listings that need to be buyer-ready for people
-                who are shopping from Florida, California, or overseas. The visuals
-                have to stand in for a walk-through, period.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold mb-3">Portales and ENMU</h3>
-              <p className="text-neutral-700">
-                Portales is 20 miles south and home to Eastern New Mexico University,
-                the third-largest university in the state. The market mixes faculty
-                housing near campus, rental-heavy streets in City Center, and rural
-                properties on the ENMU outskirts. Shoot plans here pay attention to
-                yard condition and fence lines since lot size carries more weight in
-                buyer decisions.
-              </p>
-            </div>
-            <div className="md:col-span-2">
-              <h3 className="text-xl font-semibold mb-3">Surrounding towns</h3>
-              <p className="text-neutral-700">
-                We also cover Melrose, Texico, Farwell, Muleshoe, and the small towns
-                along US-60 and US-84. If your listing is inside a 60-mile radius of
-                Clovis, there is no trip charge.
-              </p>
-            </div>
+          <div className="space-y-6">
+            {PACKAGE_FIT.map((row) => (
+              <div key={row.listing} className="border-l-2 border-accent pl-5">
+                <h3 className="text-neutral-50 text-lg font-semibold">
+                  {row.listing}: <span className="whitespace-nowrap">{row.pick}</span>
+                </h3>
+                <p className="text-neutral-300 mt-1">{row.why}</p>
+              </div>
+            ))}
           </div>
+          <p className="text-neutral-300 mt-10 max-w-3xl">
+            Add-ons and the full package lists are on the{" "}
+            <Link href="/pricing" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">pricing page</Link>.
+            For a breakdown of what drives the price, read{" "}
+            <Link href="/guides/how-much-does-real-estate-photography-cost" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">what real estate photography costs in West Texas</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* NEIGHBORHOODS */}
+      <section className="px-6 py-20 max-w-5xl mx-auto">
+        <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-4">
+          Neighborhoods and areas we cover around Clovis
+        </h2>
+        <p className="text-neutral-300 mb-10 max-w-3xl">
+          The light changes from street to street and the buyer changes from
+          one subdivision to the next, so the shoot plan changes with them.
+        </p>
+
+        <div className="grid md:grid-cols-2 gap-10">
+          <div>
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">Established Clovis</h3>
+            <p className="text-neutral-300 mb-3">
+              Colonial Park near Hillcrest Park, Raintree along the Clovis
+              Municipal Golf Course, and the Norris area hold much of the
+              upper-mid single-family inventory. Mature trees mean darker
+              interiors, so these rooms need more fill light than newer builds
+              on the east side.
+            </p>
+            <p className="text-neutral-300">
+              Mesa, Zia, and Sandzen cover the family-home and first-time-buyer
+              tier. These homes photograph best with tighter interior framing
+              that shows how the rooms connect.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">East and southeast Clovis</h3>
+            <p className="text-neutral-300 mb-3">
+              East Clovis holds much of the newer inventory. Exterior shots work
+              best early in the morning, before the afternoon wind picks up dust
+              that shows in the sky.
+            </p>
+            <p className="text-neutral-300">
+              Southeast Clovis is where a lot of Cannon families start their
+              search. For these listings we lean on room-by-room clarity and the
+              3D tour, because the buyer is usually out of state.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">Cannon AFB corridor</h3>
+            <p className="text-neutral-300">
+              Cannon Air Force Base sits west of Clovis on US-60/84. Steady PCS
+              turnover means a steady flow of listings that have to work for
+              buyers shopping from another state or overseas. See{" "}
+              <Link href="/real-estate-photography-cannon-afb-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">real estate photography for Cannon AFB moves</Link>{" "}
+              for how we shoot those.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">Portales and ENMU</h3>
+            <p className="text-neutral-300">
+              Portales is about 20 minutes south and home to Eastern New Mexico
+              University. The market mixes faculty housing near campus, rentals
+              that turn over with the school year, and rural property outside
+              town where yard condition and fence lines matter to buyers. More
+              on the{" "}
+              <Link href="/real-estate-photography-portales-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">Portales page</Link>.
+            </p>
+          </div>
+          <div className="md:col-span-2">
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">Surrounding towns</h3>
+            <p className="text-neutral-300">
+              We also cover Melrose, Texico, Farwell, Friona, Muleshoe, and the
+              small towns along US-60 and US-84. Anything within 60 miles of
+              Clovis has no travel fee. Heading the other way, we also shoot{" "}
+              <Link href="/real-estate-photography-lubbock-tx" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">Lubbock real estate photography</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* RECENT CLOVIS SHOOTS */}
+      <section className="px-6 py-20 border-y border-neutral-800 bg-neutral-900">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-4">
+            Recent shoots in Clovis
+          </h2>
+          <p className="text-neutral-300 mb-10 max-w-3xl">
+            See the finished photos before you book. Each shoot page shows the
+            full gallery and what was delivered.
+          </p>
+          <ul className="grid gap-6 sm:grid-cols-2">
+            {CLOVIS_SHOOTS.map((s) => (
+              <li key={s.href} className="border-l border-neutral-700 pl-4">
+                <Link href={s.href} className="font-semibold text-neutral-50 underline decoration-accent underline-offset-4">
+                  {s.title}
+                </Link>
+                <p className="mt-1 text-sm text-neutral-400">{s.note}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="text-neutral-300 mt-8">
+            More work from across the area is in the{" "}
+            <Link href="/portfolio" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">portfolio</Link>.
+          </p>
         </div>
       </section>
 
       {/* WHO WE WORK WITH */}
       <section className="px-6 py-20 max-w-5xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-semibold mb-10">
-          Who we work with in Eastern New Mexico
+        <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-10">
+          Who we work with in eastern New Mexico
         </h2>
         <div className="grid md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-xl font-semibold mb-3">
-              Clovis/Portales Association of REALTORS members
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">
+              Clovis and Portales listing agents
             </h3>
-            <p className="text-neutral-700">
-              CPAR has been the voice of real estate in Eastern New Mexico since 1975
-              and covers the local MLS. We know the field names, the required image
-              sizes, and the typical turnaround agents here are working against.
+            <p className="text-neutral-300">
+              Agents listing homes from Clovis to Portales get MLS-sized files
+              and photos back within 48 hours, so the listing goes live on the
+              date you told your seller.
             </p>
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-3">Cannon AFB relocation agents</h3>
-            <p className="text-neutral-700">
-              If you work with PCS-ing military families, your buyer is making a
-              six-figure decision from a laptop in another state. We build the shoot
-              around that: Matterport first, floor plan second, video third, stills
-              last.
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">Cannon AFB relocation agents</h3>
+            <p className="text-neutral-300">
+              If your buyer is making the decision from a laptop in another
+              state, we build the shoot around that: 3D tour first, floor plan
+              second, video third, stills last.
             </p>
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-3">Independent brokers</h3>
-            <p className="text-neutral-700">
-              Solo agents and small brokerages who need the same quality the regional
-              teams get, without the team pricing. Same photographer on every shoot.
-              Your listings stay consistent, so your brand stays consistent.
+            <h3 className="text-neutral-50 text-xl font-semibold mb-3">Brokerages, landlords, and hosts</h3>
+            <p className="text-neutral-300">
+              Teams and brokerages get 10 to 15% off bulk and multi-property
+              work. Landlords and short-term rental hosts get coverage built for
+              renters and guests. Same photographer on every shoot.
             </p>
           </div>
         </div>
       </section>
 
-      {/* WHY LIGHTHAUS */}
-      <section className="px-6 py-20 bg-neutral-50">
+      {/* SERVICES AND GUIDES */}
+      <section className="px-6 py-20 border-y border-neutral-800 bg-neutral-900">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-semibold mb-10">
-            Why Clovis agents work with Lighthaus
+          <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-4">
+            Services and guides for Clovis agents, hosts, and landlords
           </h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div>
-              <h3 className="text-xl font-semibold mb-2">One shooter, one edit style</h3>
-              <p className="text-neutral-700">
-                Natalie shoots, edits, and delivers every job herself. You get the
-                same look across every listing, which is how a brokerage builds a
-                recognizable visual brand instead of a mixed bag.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold mb-2">Built for remote buyers</h3>
-              <p className="text-neutral-700">
-                Every package includes the deliverables an out-of-state buyer actually
-                uses: Matterport tour, floor plan with dimensions, video walk-through,
-                and full image set. If they can&apos;t visit, they can still decide.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold mb-2">48-hour turnaround, stated up front</h3>
-              <p className="text-neutral-700">
-                Shoot Monday, live Wednesday. We put turnaround in writing so you can
-                plan your listing go-live date around it instead of hoping.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-semibold mb-2">Based in Muleshoe, covering both states</h3>
-              <p className="text-neutral-700">
-                Muleshoe is a 30-minute drive from Clovis and an hour from Portales.
-                That proximity matters when you call on a Thursday for a Friday shoot
-                because your seller moved the timeline on you.
-              </p>
-            </div>
-          </div>
+          <p className="text-neutral-300 mb-10 max-w-3xl">
+            Each service page explains exactly what is included and how it is
+            delivered.
+          </p>
+          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICE_LINKS.map((s) => (
+              <li key={s.href} className="border-l border-neutral-700 pl-4">
+                <Link href={s.href} className="font-semibold text-neutral-50 underline decoration-accent underline-offset-4">
+                  {s.label}
+                </Link>
+                <p className="mt-1 text-sm text-neutral-400">{s.note}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="text-neutral-300 mt-10 max-w-3xl">
+            Renting out a house near the base? The{" "}
+            <Link href="/guides/rent-house-listing-photos" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">rent house photo guide</Link>{" "}
+            covers which rooms to shoot. Listing land outside town? Read{" "}
+            <Link href="/guides/drone-photography-for-land-listings" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">drone photography for land listings</Link>.
+            Hosting guests? Start with the{" "}
+            <Link href="/guides/airbnb-vrbo-photography-tips" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">Airbnb and VRBO photo tips</Link>.
+          </p>
         </div>
       </section>
 
@@ -418,83 +518,41 @@ export default function ClovisPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(clovisFaqSchema) }}
         />
-        <h2 className="text-3xl md:text-4xl font-semibold mb-10">
-          Clovis NM real estate photographer — FAQ
+        <h2 className="text-neutral-50 text-3xl md:text-4xl font-semibold mb-10">
+          Clovis NM real estate photographer FAQ
         </h2>
         <div className="space-y-8">
-          <div>
-            <h3 className="text-lg font-semibold mb-2">
-              Do you cover both Clovis and Portales in the same shoot day?
-            </h3>
-            <p className="text-neutral-700">
-              Yes. Portales is 20 minutes south of Clovis, so we schedule two shoots
-              on the same day regularly. No extra trip fee between the two towns.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-2">
-              Do you work with Cannon AFB relocation listings?
-            </h3>
-            <p className="text-neutral-700">
-              Yes, often. For PCS listings we recommend the Matterport tour and floor
-              plan at minimum, because most of your buyer pool is shopping from another
-              state and needs to measure rooms before they can decide.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-2">
-              How fast can you turn a shoot around for a Monday listing?
-            </h3>
-            <p className="text-neutral-700">
-              Shoot on Friday or Saturday, deliver by Sunday night, live Monday. If
-              the timeline is tighter than 48 hours, ask and we will tell you honestly
-              whether we can hit it.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-2">
-              What does a full Clovis listing package cost?
-            </h3>
-            <p className="text-neutral-700">
-              Packages start at $199. Most Clovis and Portales agents book the middle
-              tier that includes HDR photos, drone, video, and the Matterport tour.
-              Full pricing is on the pricing page.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-2">
-              Do you travel outside Clovis and Portales?
-            </h3>
-            <p className="text-neutral-700">
-              Yes, within a 60-mile radius of Clovis at no trip charge. That covers
-              Melrose, Texico, Farwell, Muleshoe, and most of the small towns along
-              US-60 and US-84. Farther out, ask and we will quote travel.
-            </p>
-          </div>
+          {FAQS.map((f) => (
+            <div key={f.q}>
+              <h3 className="text-neutral-50 text-lg font-semibold mb-2">{f.q}</h3>
+              <p className="text-neutral-300">{f.a}</p>
+            </div>
+          ))}
         </div>
       </section>
 
       {/* FINAL CTA */}
-      <section className="px-6 py-20 bg-black text-white">
+      <section className="px-6 py-20 border-t border-neutral-800 bg-neutral-950 text-neutral-50">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl md:text-5xl font-semibold mb-6">
-            Real estate photographer in Clovis NM — starting at $199
+          <h2 className="text-neutral-50 text-3xl md:text-5xl font-semibold mb-6">
+            Real estate photographer in Clovis NM, starting at $199
           </h2>
           <p className="text-lg text-neutral-300 mb-10">
-            Book your Clovis NM or Portales listing now. HDR photos, walk-through video,
-            Matterport 3D virtual tour, and aerial drone photography — back in your inbox
-            inside 48 hours.
+            Request a shoot for your Clovis or Portales listing and Natalie will
+            confirm the time by email. Photos come back within 48 hours, video
+            and 3D tours within 72. Call or text (806) 341-9922, Monday to
+            Friday, 9 to 6.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link
               href="/contact"
-              className="inline-block px-8 py-4 bg-white text-black font-medium rounded hover:bg-neutral-200"
+              className="inline-block px-8 py-4 bg-accent text-accent-foreground font-semibold rounded hover:bg-accent-hover"
             >
-              Book Your Shoot
+              Request a Shoot
             </Link>
             <Link
               href="/pricing"
-              className="inline-block px-8 py-4 border border-white text-white font-medium rounded hover:bg-neutral-900"
+              className="inline-block px-8 py-4 border border-neutral-600 text-neutral-50 font-medium rounded hover:bg-neutral-900"
             >
               See Pricing
             </Link>
