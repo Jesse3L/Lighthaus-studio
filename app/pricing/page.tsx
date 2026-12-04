@@ -6,14 +6,15 @@ import { FAQ } from "@/components/home/FAQ"
 import { HOME_FAQS, faqSchema as buildFaqSchema } from "@/lib/home-faq"
 
 import { Metadata } from "next"
+import Link from "next/link"
 
 export const metadata: Metadata = {
     title: "Real Estate Photography Pricing & Packages | Lighthaus",
-    description: "Transparent pricing for real estate photography in Clovis NM and Lubbock TX. Base $199, Pro $275, Ultimate $350. HDR photos, 3D tours, drone, and video. No hidden fees.",
+    description: "Real estate photography pricing for Clovis NM and Lubbock TX: Base $199, Pro $275, Ultimate $350. HDR photos, 3D tours, drone, and video. No hidden fees.",
     alternates: { canonical: "/pricing" },
     openGraph: {
         title: "Real Estate Photography Pricing & Packages | Lighthaus",
-        description: "Transparent pricing for real estate photography in Clovis NM and Lubbock TX. Base $199, Pro $275, Ultimate $350. HDR photos, 3D tours, drone, and video. No hidden fees.",
+        description: "Real estate photography pricing for Clovis NM and Lubbock TX: Base $199, Pro $275, Ultimate $350. HDR photos, 3D tours, drone, and video. No hidden fees.",
     }
 }
 
@@ -49,13 +50,17 @@ export default function PricingPage() {
                     <h3 className="text-2xl font-bold mb-6 text-center">Add-Ons</h3>
                     <div className="grid gap-4 sm:grid-cols-2">
                         {[
-                            { name: "Virtual Staging", price: "$35 / photo" },
-                            { name: "Twilight Edit", price: "$25 / photo" },
+                            { name: "Virtual Staging", price: "$35 / photo", href: "/guides/virtual-staging-for-real-estate" },
+                            { name: "Twilight Edit", price: "$25 / photo", href: "/guides/twilight-real-estate-photography" },
                             { name: "Amenities (Pool/Gym)", price: "$50" },
                             { name: "RUSH (Same Day Delivery)", price: "$75" },
                         ].map((addon, i) => (
                             <div key={i} className="flex justify-between items-center p-4 border border-white/10 rounded-lg hover:bg-neutral-800 transition-colors">
-                                <span className="font-semibold">{addon.name}</span>
+                                {addon.href ? (
+                                    <Link href={addon.href} className="font-semibold underline decoration-neutral-600 underline-offset-4 hover:decoration-accent">{addon.name}</Link>
+                                ) : (
+                                    <span className="font-semibold">{addon.name}</span>
+                                )}
                                 <span className="text-primary font-bold">{addon.price}</span>
                             </div>
                         ))}

@@ -59,9 +59,15 @@
         "airbnb photography amarillo (0 / 12)"
       ],
       "why": "Ubersuggest rank tracking 2026-12-02 (Amarillo 1026182): 'real estate photographer amarillo tx' #23 and 'real estate photography amarillo' #25 land on /photography-for-real-estate-agents, while /real-estate-photography-amarillo-tx does not rank. Same pattern the Lubbock and Clovis fixes solved: strengthen the Amarillo page with Amarillo-only content, link it from service pages with a descriptive anchor. Travel to Amarillo is a flat fee quoted up front; never state an amount.",
-      "status": "todo",
+      "status": "done",
       "source": "ubersuggest",
-      "keyword_checked": "2026-12-03"
+      "keyword_checked": "2026-12-03",
+      "date": "2026-12-04",
+      "result": "Added three Amarillo-only sections (out-of-town buyers, neighborhoods and property types, planning around Panhandle wind and airport airspace) and 3 FAQs; meta 148. All 6 service pages now link to it with the anchor 'Amarillo real estate photography'; portfolio links to it too. Agents page keeps its content.",
+      "urls": [
+        "/real-estate-photography-amarillo-tx"
+      ],
+      "branch": "seo-tuneup-2026-12-04"
     },
     {
       "id": "town-meta-descriptions",
@@ -71,8 +77,11 @@
       "volume": 0,
       "sd": 4,
       "why": "All 11 town pages in lib/service-areas.ts have meta descriptions of 173 to 190 characters, so Google cuts them. Rewrite each to 140-160 without touching titles, H1s or intros (Muleshoe, Littlefield, Plainview, Canyon and Hereford rank top 5 for their towns).",
-      "status": "todo",
-      "source": "repo check 2026-12-03"
+      "status": "done",
+      "source": "repo check 2026-12-03",
+      "date": "2026-12-04",
+      "result": "All 11 town meta descriptions rewritten to 147-157 characters. Titles, H1s and intros untouched.",
+      "branch": "seo-tuneup-2026-12-04"
     },
     {
       "id": "thin-index-pages",
@@ -82,8 +91,16 @@
       "volume": 0,
       "sd": 4,
       "why": "Monthly check 2026-12-03. Ubersuggest site audit (2026-12-02, score 95) flags /portfolio (90 words), /guides (110), /agents (116) and /agents/alyssa-leal (199) as low word count; Search Console showed portfolio and agent pages as discovered but not indexed. Add a short, specific intro to each index (who it is for, what to look at, links to the town and service pages) without changing the page layouts. /agents copy must not invent agent names or endorsements.",
-      "status": "todo",
-      "source": "ubersuggest site audit + monthly check"
+      "status": "done",
+      "source": "ubersuggest site audit + monthly check",
+      "date": "2026-12-04",
+      "result": "Added specific intro/help sections with internal links to /portfolio, /guides and /agents (agents lead em dash removed). /agents/alyssa-leal left alone: its copy comes from Sanity and needs real listing facts.",
+      "urls": [
+        "/portfolio",
+        "/guides",
+        "/agents"
+      ],
+      "branch": "seo-tuneup-2026-12-04"
     },
     {
       "id": "virtual-staging-guide",
@@ -98,7 +115,13 @@
         "virtual staging before and after (40 / 23)"
       ],
       "why": "Lighthaus already sells virtual staging at $35 per photo (see /pricing). High-volume, low-difficulty keyword that agents search.",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-04",
+      "result": "Published /guides/virtual-staging-for-real-estate (about 1,200 words, 4 FAQs). Linked from /pricing add-ons, /guides, agents and rental service pages.",
+      "urls": [
+        "/guides/virtual-staging-for-real-estate"
+      ],
+      "branch": "seo-tuneup-2026-12-04"
     },
     {
       "id": "twilight-photography-guide",
@@ -108,7 +131,13 @@
       "volume": 390,
       "sd": 29,
       "why": "Already tracked, not ranking. Twilight is an add-on on /pricing and a strong Airbnb cover-photo angle.",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-04",
+      "result": "Published /guides/twilight-real-estate-photography (about 1,200 words, 4 FAQs). Linked from /pricing add-ons, /guides, the Airbnb page, commercial and agents service pages.",
+      "urls": [
+        "/guides/twilight-real-estate-photography"
+      ],
+      "branch": "seo-tuneup-2026-12-04"
     },
     {
       "id": "cannon-afb-pcs-selling-guide",

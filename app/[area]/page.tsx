@@ -9,6 +9,7 @@ import { FAQ } from '@/components/home/FAQ'
 import { PricingPreview } from '@/components/home/PricingPreview'
 import { FinalCTA } from '@/components/home/FinalCTA'
 import { getSitePhotos } from '@/sanity/lib/site-photos'
+import { SERVICE_PAGES } from '@/lib/service-pages'
 
 // Only the towns listed in lib/service-areas.ts exist; anything else 404s.
 export const dynamicParams = false
@@ -143,13 +144,44 @@ export default async function ServiceAreaPage({ params }: Props) {
         </div>
       </section>
 
+      {a.sections?.map((s, i) => (
+        <section key={s.h2} className={`${i % 2 ? 'bg-neutral-900' : 'bg-neutral-950'} py-16 md:py-20`}>
+          <div className="container-custom max-w-4xl">
+            <h2 className="text-3xl font-bold leading-[1.1] text-neutral-50 sm:text-4xl">{s.h2}</h2>
+            <div className="mt-6 space-y-5 text-lg leading-relaxed text-neutral-300">
+              {s.paragraphs.map((t) => <p key={t} className="max-w-[68ch]">{t}</p>)}
+            </div>
+            {s.bullets && (
+              <ul className="mt-6 divide-y divide-neutral-800 border-y border-neutral-800">
+                {s.bullets.map((b) => (
+                  <li key={b} className="flex gap-3 py-4 text-neutral-200">
+                    <span aria-hidden className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                    {b}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      ))}
+
       <PricingPreview heading={`Real estate photography pricing in ${a.city}`} />
 
       <FAQ faqs={a.faqs} title={`${a.city} questions`} />
 
       <section className="border-t border-neutral-800 bg-neutral-950 py-14">
         <div className="container-custom">
-          <h2 className="text-xl font-semibold text-neutral-50">Nearby service areas</h2>
+          <h2 className="text-xl font-semibold text-neutral-50">Services available in {a.city}</h2>
+          <ul className="mt-5 flex flex-wrap gap-3">
+            {SERVICE_PAGES.map((sp) => (
+              <li key={sp.slug}>
+                <Link href={`/${sp.slug}`} className="inline-flex h-10 items-center rounded-full border border-neutral-700 px-5 text-sm text-neutral-200 hover:border-accent hover:text-neutral-50">
+                  {sp.navLabel}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h2 className="mt-10 text-xl font-semibold text-neutral-50">Nearby service areas</h2>
           <ul className="mt-5 flex flex-wrap gap-3">
             {a.nearby.map((slug) => (
               <li key={slug}>

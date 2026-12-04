@@ -40,6 +40,19 @@ export default function GuidesPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides` },
+            ],
+          }),
+        }}
+      />
       <section className="bg-neutral-950 pt-32 pb-12 md:pt-44 md:pb-16">
         <div className="container-custom">
           <h1 className="max-w-[20ch] text-4xl font-bold leading-[1.05] text-neutral-50 sm:text-5xl lg:text-6xl">
@@ -69,6 +82,24 @@ export default function GuidesPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="border-t border-neutral-800 bg-neutral-950 py-16">
+        <div className="container-custom max-w-4xl space-y-5 text-lg leading-relaxed text-neutral-300">
+          <h2 className="text-2xl font-bold text-neutral-50 sm:text-3xl">Who these guides are for</h2>
+          <p className="max-w-[68ch]">
+            Agents will find the most here on pricing, drone work for land, virtual staging, and twilight photos. Airbnb and VRBO hosts
+            should start with the photo tips guide, and landlords with the rent house guide. Each one is written from real shoots around
+            Lubbock, Clovis, Muleshoe, and Amarillo, and none of them assumes you will hire us.
+          </p>
+          <p className="max-w-[68ch]">
+            If you would rather have it done for you, see{' '}
+            <Link href="/photography-for-real-estate-agents" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">photography for real estate agents</Link>,{' '}
+            <Link href="/airbnb-photography-lubbock-tx-clovis-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">Airbnb photography</Link>,{' '}
+            <Link href="/rental-property-photography-lubbock-tx-clovis-nm" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">rental property photos</Link>, or our{' '}
+            <Link href="/pricing" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">package pricing</Link>.
+          </p>
+        </div>
       </section>
 
       <FinalCTA />

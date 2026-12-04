@@ -8,7 +8,7 @@ import { Button } from "@/components/shared/Button";
 import { Building, Camera, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Partner Agents — West Texas & Eastern NM Real Estate | Lighthaus",
+  title: "Partner Real Estate Agents in West Texas & Eastern NM",
   description: "Real estate agents Lighthaus partners with across Lubbock, Clovis, Muleshoe, and the West Texas–Eastern NM corridor. See recent shoots and connect directly.",
   alternates: {
     canonical: "/agents"
@@ -60,7 +60,7 @@ export default async function AgentsIndexPage() {
         <div className="mt-8">
           <H1 className="mb-4">Partner Agents</H1>
           <Lead className="max-w-2xl text-neutral-300">
-            We work with listing agents across Lubbock, Clovis, Muleshoe, and the West Texas–Eastern NM corridor. Better photography starts with a partnership — the sharper we know your brand and your buyers, the sharper the shoot.
+            We work with listing agents across Lubbock, Clovis, Muleshoe, Amarillo, and the towns in between. The better we know your brand and your buyers, the better the shoot.
           </Lead>
         </div>
       </Section>
@@ -106,6 +106,24 @@ export default async function AgentsIndexPage() {
           </div>
         )}
       </Section>
+
+      <section className="border-t border-neutral-800 bg-neutral-900 py-16">
+        <div className="container-custom max-w-4xl space-y-5 text-lg leading-relaxed text-neutral-300">
+          <h2 className="text-2xl font-bold text-neutral-50 sm:text-3xl">What a partner page shows</h2>
+          <p className="max-w-[68ch]">
+            Each partner page collects the listings we have photographed for that agent, with the full photo sets and short notes on how
+            each shoot was planned. Agents can share the link with sellers, so they see exactly how their home
+            will be marketed, from the first exterior photo to the 3D tour.
+          </p>
+          <p className="max-w-[68ch]">
+            Teams and brokerages that send steady work get 10 to 15% off bulk and multi-property shoots. See how booking, turnaround, and
+            team pricing work on our{' '}
+            <Link href="/photography-for-real-estate-agents" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">real estate photography for agents</Link>{' '}
+            page, or compare{' '}
+            <Link href="/pricing" className="underline decoration-accent underline-offset-4 hover:text-neutral-50">listing photo packages</Link>.
+          </p>
+        </div>
+      </section>
 
       <section className="py-24 border-t border-neutral-800 mt-16 bg-neutral-950">
         <div className="max-w-2xl mx-auto text-center px-4">

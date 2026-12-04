@@ -8,10 +8,12 @@ import { guide as airbnbVrboTips } from "./airbnb-vrbo-photography-tips";
 import { guide as photographyCost } from "./how-much-does-real-estate-photography-cost";
 import { guide as rentHousePhotos } from "./rent-house-listing-photos";
 import { guide as droneLand } from "./drone-photography-for-land-listings";
+import { guide as virtualStaging } from "./virtual-staging-for-real-estate";
+import { guide as twilight } from "./twilight-real-estate-photography";
 
 export type { Guide } from "./types";
 
-export const GUIDES: Guide[] = [airbnbVrboTips, photographyCost, rentHousePhotos, droneLand].sort(
+export const GUIDES: Guide[] = [airbnbVrboTips, photographyCost, rentHousePhotos, droneLand, virtualStaging, twilight].sort(
   (a, b) => b.published.localeCompare(a.published),
 );
 
