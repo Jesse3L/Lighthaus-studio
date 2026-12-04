@@ -17,6 +17,8 @@ export type ServiceArea = {
   intro: string[];
   listingTypes: { title: string; body: string }[];
   recommendation: string;
+  // Optional longer sections for the bigger markets (rendered after the intro).
+  sections?: { h2: string; paragraphs: string[]; bullets?: string[] }[];
   faqs: { q: string; a: string }[];
   nearby: string[]; // other slugs (or existing page paths)
 };
@@ -33,7 +35,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: false,
     metaTitle: "Real Estate Photographer Portales NM | Lighthaus Studio",
     metaDescription:
-      "Real estate photography in Portales, NM and Roosevelt County. HDR listing photos, Matterport 3D tours, drone aerials, and video. No travel fee. Photos in 48 hours, packages from $199.",
+      "Real estate photography in Portales, NM and Roosevelt County: HDR listing photos, Matterport 3D tours, drone, and video. No travel fee. Packages from $199.",
     h1: "Real estate photography in Portales, New Mexico",
     intro: [
       "Portales is twenty minutes down US-70 from Clovis, so it sits squarely inside our no-travel-fee zone. We regularly shoot a Clovis listing in the morning and a Portales listing the same afternoon.",
@@ -82,7 +84,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: false,
     metaTitle: "Cannon AFB Real Estate Photographer | Lighthaus Studio",
     metaDescription:
-      "Real estate photography for Cannon AFB PCS listings in Clovis, Portales, Texico, and Melrose. Matterport 3D tours and floor plans for buyers shopping from out of state. No travel fee.",
+      "Real estate photography for Cannon AFB PCS listings in Clovis, Portales, and Texico. Matterport 3D tours and floor plans for out-of-state buyers. No travel fee.",
     h1: "Real estate photography for Cannon AFB moves",
     intro: [
       "When a family gets orders to Cannon, they usually pick a house before they ever see Curry County. That makes listing media the showing. If the photos and tour don't answer their questions, the home gets skipped.",
@@ -131,7 +133,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: false,
     metaTitle: "Real Estate Photographer Muleshoe TX | Lighthaus Studio",
     metaDescription:
-      "Muleshoe, TX real estate photography from a studio based right here in Bailey County. HDR photos, drone aerials, Matterport 3D tours, and video. No travel fee, photos in 48 hours.",
+      "Muleshoe, TX real estate photography from a studio based in Bailey County. HDR photos, drone aerials, Matterport 3D tours, and video. No travel fee.",
     h1: "Real estate photography in Muleshoe, Texas",
     intro: [
       "Muleshoe is home base. Natalie lives and works here, which means Bailey County listings get the most flexible scheduling we offer, including last-minute shoots when the weather finally cooperates.",
@@ -180,7 +182,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: false,
     metaTitle: "Real Estate Photographer Friona TX | Lighthaus Studio",
     metaDescription:
-      "Real estate photography in Friona, Bovina, and Farwell, TX. HDR listing photos, drone aerials for farm and ranch land, and Matterport 3D tours. No travel fee, packages from $199.",
+      "Real estate photography in Friona, Bovina, and Farwell, TX. HDR listing photos, drone aerials for farm and ranch land, and 3D tours. No travel fee.",
     h1: "Real estate photography in Friona and Parmer County",
     intro: [
       "Friona sits on US-60 between Clovis and Hereford, and the whole Parmer County corridor, from Farwell through Bovina to Friona, is inside our no-travel-fee zone.",
@@ -229,7 +231,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: true,
     metaTitle: "Real Estate Photographer Hereford TX | Lighthaus Studio",
     metaDescription:
-      "Real estate photography in Hereford, TX and Deaf Smith County. HDR listing photos, FAA Part 107 drone aerials for farm and ranch listings, Matterport 3D tours, and video. Photos in 48 hours.",
+      "Real estate photography in Hereford, TX and Deaf Smith County. HDR photos, FAA Part 107 drone for farm and ranch listings, and Matterport 3D tours.",
     h1: "Real estate photography in Hereford, Texas",
     intro: [
       "Hereford is just over an hour up US-60 from Clovis, and we make the trip for agents who want the same polished listing media their Amarillo and Lubbock competitors are using.",
@@ -278,7 +280,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: false,
     metaTitle: "Real Estate Photographer Littlefield TX | Lighthaus Studio",
     metaDescription:
-      "Real estate photography in Littlefield, Amherst, Sudan, and Lamb County, TX. HDR listing photos, drone aerials, Matterport 3D tours, and video. No travel fee, photos in 48 hours.",
+      "Real estate photography in Littlefield, Amherst, Sudan, and Lamb County, TX. HDR listing photos, drone aerials, and Matterport 3D tours. No travel fee.",
     h1: "Real estate photography in Littlefield and Lamb County",
     intro: [
       "Littlefield is on US-84 between Muleshoe and Lubbock, about forty minutes from our home base. That puts it inside our no-travel-fee zone even though it's a long way from Clovis.",
@@ -327,7 +329,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: true,
     metaTitle: "Real Estate Photographer Levelland TX | Lighthaus Studio",
     metaDescription:
-      "Real estate and new construction photography in Levelland, TX. HDR photos for builders and agents, Matterport 3D tours, drone aerials of new subdivisions, and video. Photos in 48 hours.",
+      "Real estate and new construction photography in Levelland, TX. HDR photos for builders and agents, Matterport tours, and drone aerials of new subdivisions.",
     h1: "Real estate and new construction photography in Levelland, Texas",
     intro: [
       "Levelland has been growing, and a lot of what's listed there now is new construction. Builders need photos that sell a finished home, a floor plan, and sometimes a whole subdivision before the next phase is even framed.",
@@ -376,7 +378,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: false,
     metaTitle: "Real Estate Photographer Plainview TX | Lighthaus Studio",
     metaDescription:
-      "Real estate photography in Plainview, TX and Hale County. HDR listing photos, Matterport 3D tours, drone aerials, and video for agents and builders. No travel fee, photos in 48 hours.",
+      "Real estate photography in Plainview, TX and Hale County. HDR listing photos, Matterport 3D tours, drone, and video for agents and builders. No travel fee.",
     h1: "Real estate photography in Plainview, Texas",
     intro: [
       "Plainview is one of our regular stops, and listings inside town carry no travel fee. Agents here get the same 48-hour turnaround and full menu of services as agents in Lubbock.",
@@ -425,7 +427,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: true,
     metaTitle: "Real Estate Photographer Tucumcari NM | Lighthaus Studio",
     metaDescription:
-      "Real estate and short-term rental photography in Tucumcari, NM and Quay County. HDR photos, drone aerials, Matterport 3D tours, and video for agents, owners, and Route 66 businesses.",
+      "Real estate and short-term rental photography in Tucumcari, NM and Quay County. HDR photos, drone, and 3D tours for agents, owners, and Route 66 businesses.",
     h1: "Real estate photography in Tucumcari, New Mexico",
     intro: [
       "Tucumcari sits on I-40 and old Route 66, about an hour and a half north of Clovis. Buyers and guests here are often coming from far away, which makes good listing media even more important.",
@@ -474,7 +476,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: true,
     metaTitle: "Real Estate & Airbnb Photographer Canyon TX | Lighthaus",
     metaDescription:
-      "Real estate and Airbnb / VRBO photography in Canyon, TX. Listing photos for realtors, rental photos for hosts near Palo Duro Canyon and WTAMU, drone aerials, and Matterport 3D tours.",
+      "Real estate and Airbnb / VRBO photography in Canyon, TX. Listing photos for realtors, rental photos for hosts near Palo Duro Canyon, drone, and 3D tours.",
     h1: "Real estate and vacation rental photography in Canyon, Texas",
     intro: [
       "Canyon works two ways. Realtors list family homes and acreage for buyers who want a small-town feel twenty minutes from Amarillo, and hosts run Airbnb and VRBO rentals for the visitors who come for Palo Duro Canyon and West Texas A&M weekends.",
@@ -523,7 +525,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
     travelFee: true,
     metaTitle: "Real Estate & Airbnb Photographer Amarillo TX | Lighthaus",
     metaDescription:
-      "Real estate photography for Amarillo realtors and Airbnb / VRBO photography for hosts. HDR listing photos, Matterport 3D tours, drone aerials, and video. Photos in 48 hours.",
+      "Real estate photographer in Amarillo, TX for agents and Airbnb hosts. HDR listing photos, Matterport 3D tours, drone, and video. Photos in 48 hours.",
     h1: "Real estate and Airbnb photography in Amarillo, Texas",
     intro: [
       "Amarillo is the biggest market in the Panhandle, and it moves on two tracks: realtors selling homes to families relocating for work, and hosts renting to the steady stream of I-40 and Route 66 travelers who need a place for a night or a week.",
@@ -545,6 +547,36 @@ export const SERVICE_AREAS: ServiceArea[] = [
     ],
     recommendation:
       "Realtors usually book the Pro package for its 3D tour and floor plan. Hosts should ask about our short-term rental photography, and anyone with several properties should ask about multi-listing pricing.",
+    sections: [
+      {
+        h2: "What Amarillo buyers need to see before they call",
+        paragraphs: [
+          "A lot of Amarillo buyers are shopping from somewhere else. Families move in for jobs at the hospitals in the Medical Center district, at Pantex, at the Texas Tech Health Sciences Center campus, and with the feedyards and ag companies around the Panhandle. Many of them pick a shortlist from their phone and fly in for one weekend of showings.",
+          "For those buyers, a real estate photographer in Amarillo has one job: make the online listing answer as many questions as a showing would. That means every room photographed straight and bright, a Matterport 3D tour they can walk through with a spouse back home, and a 2D floor plan so they can check whether the furniture fits. Listings that skip the tour and floor plan tend to get the same questions by text over and over.",
+        ],
+      },
+      {
+        h2: "Amarillo neighborhoods and property types we plan for",
+        paragraphs: [
+          "Amarillo homes vary a lot from one side of town to the other, and each kind of listing gets planned a little differently.",
+        ],
+        bullets: [
+          "Older homes in Wolflin and Bivins: mature trees and deep porches, so we time exteriors for the side of the street that gets good light",
+          "Southwest Amarillo, The Colonies, and Greenways: larger floor plans where a 3D tour and floor plan save showings",
+          "New construction on the south and west edges of town: builder photos before landscaping fills in, plus aerials that show the subdivision",
+          "Acreage toward Bushland, Canyon, and Lake Tanglewood: drone aerials that show the lot, the shop, and the drive in from the road",
+          "Short-term rentals near I-40 and Route 66 on Sixth Avenue: every room, the amenities guests filter for, and twilight exteriors",
+        ],
+      },
+      {
+        h2: "Planning an Amarillo listing shoot",
+        paragraphs: [
+          "Panhandle weather is the main scheduling factor. Wind can ground a drone even on a clear day, and spring storms roll through fast, so we watch the forecast for every Amarillo booking and move the aerial portion if the wind is too strong to fly safely. Interior photos and the 3D scan go ahead either way.",
+          "Parts of Amarillo sit in controlled airspace around Rick Husband Amarillo International Airport. Natalie flies under an FAA Part 107 certificate and checks every address ahead of time, getting FAA authorization where the location requires it.",
+          "Because Amarillo is outside our no-travel-fee zone, there's a flat travel fee that we quote before you book. If you have several listings or rentals, we can shoot them on one trip and split the fee across them. Photos are delivered within 48 hours, and video and 3D tours within 72 hours.",
+        ],
+      },
+    ],
     faqs: [
       {
         q: "Do you photograph Airbnb and VRBO rentals in Amarillo?",
@@ -557,6 +589,18 @@ export const SERVICE_AREAS: ServiceArea[] = [
       {
         q: "Is there a travel fee for Amarillo?",
         a: "Yes. A flat travel fee applies because Amarillo is outside our home zone. We quote it before you book and split it across properties when we shoot several in one trip.",
+      },
+      {
+        q: "How fast will I get photos for an Amarillo listing?",
+        a: "Edited photos are delivered within 48 hours of the shoot. Matterport 3D tours and walkthrough video are delivered within 72 hours.",
+      },
+      {
+        q: "Can you fly a drone over my Amarillo listing?",
+        a: "In most cases, yes. Natalie holds an FAA Part 107 certificate and checks the airspace for every address. Near the airport, she gets FAA authorization before the shoot, and windy days can push the aerials to a calmer time.",
+      },
+      {
+        q: "Which package do Amarillo agents usually book?",
+        a: "The Pro package, at $275, is the most common choice. It includes 25 to 30 edited photos, drone aerials, a Matterport 3D tour, and a 2D floor plan, which covers what out-of-town buyers need.",
       },
     ],
     nearby: ["real-estate-photography-canyon-tx", "real-estate-photography-hereford-tx", "airbnb-photography-lubbock-tx-clovis-nm"],

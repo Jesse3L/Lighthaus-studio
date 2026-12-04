@@ -92,7 +92,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Yes. We fly for builders, commercial properties, ag operations, and businesses that need aerial marketing photos. Tell us what you need and we'll quote it.",
       },
     ],
-    related: ["matterport-3d-tours-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "commercial-photography-lubbock-tx-clovis-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm"],
+    related: ["matterport-3d-tours-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "commercial-photography-lubbock-tx-clovis-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
     updated: "2026-11-24",
   },
   {
@@ -146,6 +146,10 @@ export const SERVICE_PAGES: ServicePage[] = [
     pricing: "residential",
     faqs: [
       {
+        q: "What is a Matterport tour?",
+        a: "A Matterport tour is a 3D model of a home made with a Matterport scanning camera. Buyers open it in a browser and move from room to room, switch to a dollhouse view of the whole house, and pull up a floor plan with dimensions. It works on a phone with no app to download.",
+      },
+      {
         q: "How much does a Matterport tour cost?",
         a: "A Matterport 3D tour and floor plan are included in the Pro package, which starts at $275 with 25–30 photos and drone aerials. Larger homes are quoted up front.",
       },
@@ -162,8 +166,8 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Yes. We scan offices, retail spaces, event venues, and short-term rentals. Commercial scans are quoted on square footage.",
       },
     ],
-    related: ["drone-photography-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "real-estate-photography-cannon-afb-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm"],
-    updated: "2026-11-24",
+    related: ["drone-photography-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "real-estate-photography-cannon-afb-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
+    updated: "2026-12-04",
   },
   {
     slug: "real-estate-video-lubbock-tx-clovis-nm",
@@ -216,7 +220,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Yes. Short-term rental hosts use our videos on their listings and social pages, and we film commercial spaces for leasing and marketing.",
       },
     ],
-    related: ["drone-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "photography-for-real-estate-agents", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm"],
+    related: ["drone-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "photography-for-real-estate-agents", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
     updated: "2026-11-24",
   },
   {
@@ -279,7 +283,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Yes. We shoot interiors, exteriors, and detail photos sized for websites, social media, and Google Business Profiles.",
       },
     ],
-    related: ["drone-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "photography-for-real-estate-agents", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm"],
+    related: ["drone-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "photography-for-real-estate-agents", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
     updated: "2026-11-24",
   },
   {
@@ -348,7 +352,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Yes. We photograph turnovers for property managers and investors, and we offer volume pricing for owners with several units.",
       },
     ],
-    related: ["airbnb-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "real-estate-photography-canyon-tx", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm"],
+    related: ["airbnb-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "real-estate-photography-canyon-tx", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
     updated: "2026-11-24",
   },
   {
@@ -409,7 +413,7 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Yes. We cover towns within about 100 miles of Clovis, plus Amarillo and Canyon. There's no travel fee within 60 miles of Clovis or Muleshoe, or in Lubbock and Plainview.",
       },
     ],
-    related: ["matterport-3d-tours-lubbock-tx-clovis-nm", "drone-photography-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm"],
+    related: ["matterport-3d-tours-lubbock-tx-clovis-nm", "drone-photography-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
     updated: "2026-11-24",
   },
 ];

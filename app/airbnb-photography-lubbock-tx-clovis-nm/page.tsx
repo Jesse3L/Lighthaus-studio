@@ -11,13 +11,13 @@ import { Check, Star, Shield, Home, Eye, Heart } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Airbnb & VRBO Photographer Lubbock & Clovis | Lighthaus",
-  description: "Specialized Airbnb and vacation rental photographer in Lubbock TX and Clovis NM. Editorial-style interior photos, drone aerials, Matterport 3D tours, and floor plans. Built to increase click-through rates, nightly bookings, and guest reviews.",
+  description: "Airbnb and VRBO photographer in Lubbock TX and Clovis NM. Rental photos that win the click, plus drone aerials, Matterport 3D tours, and floor plans for hosts.",
   alternates: {
     canonical: "/airbnb-photography-lubbock-tx-clovis-nm",
   },
   openGraph: {
     title: "Airbnb & VRBO Photographer Lubbock & Clovis | Lighthaus",
-    description: "Specialized Airbnb and vacation rental photographer in Lubbock TX and Clovis NM. Editorial-style interior photos, drone aerials, Matterport 3D tours, and floor plans. Built to increase click-through rates, nightly bookings, and guest reviews.",
+    description: "Airbnb and VRBO photographer in Lubbock TX and Clovis NM. Rental photos that win the click, plus drone aerials, Matterport 3D tours, and floor plans for hosts.",
     type: "website",
   },
 };
@@ -357,6 +357,10 @@ export default async function AirbnbPhotographyPage() {
             <p className="text-muted-foreground leading-relaxed">
               Our free guide covers the cover shot, staging, and photo order that win bookings.{" "}
               <Link href="/guides/airbnb-vrbo-photography-tips" className="text-accent hover:underline">Airbnb and VRBO photography tips</Link>
+            </p>
+            <p className="mt-3 text-muted-foreground leading-relaxed">
+              Thinking about a dusk cover photo? Here is when a real twilight shoot beats a twilight edit.{" "}
+              <Link href="/guides/twilight-real-estate-photography" className="text-accent hover:underline">Twilight real estate photography</Link>
             </p>
           </div>
         </div>

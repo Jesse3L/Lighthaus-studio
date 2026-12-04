@@ -3,7 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { SERVICE_PAGES, getServicePage } from '@/lib/service-pages'
-import { nearbyLabel } from '@/lib/service-areas'
+import { getServiceArea, nearbyLabel } from '@/lib/service-areas'
 import { SITE_URL, STARTING_PRICE, TURNAROUND, TRAVEL_POLICY } from '@/lib/business'
 import { faqSchema } from '@/lib/home-faq'
 import { GUIDES } from '@/lib/guides'
@@ -25,6 +25,8 @@ export function serviceLandingMetadata(slug: string): Metadata {
 }
 
 export function relatedLabel(slug: string) {
+  const area = getServiceArea(slug)
+  if (area) return `${area.city} real estate photography`
   return getServicePage(slug)?.navLabel ?? nearbyLabel(slug)
 }
 

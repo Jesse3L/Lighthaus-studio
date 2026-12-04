@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, type ReactNode } from "react"
 import Link from "next/link"
 import { Section } from "@/components/shared/Section"
 import { H1, Lead } from "@/components/shared/Typography"
@@ -8,7 +8,7 @@ import { Button } from "@/components/shared/Button"
 import type { Property } from "@/lib/properties"
 import { PropertyCard } from "@/components/portfolio/PropertyCard"
 
-export function PortfolioGallery({ properties }: { properties: Property[] }) {
+export function PortfolioGallery({ properties, children }: { properties: Property[]; children?: ReactNode }) {
     // Sort properties: Featured first, then by published date descending.
     const sortedProperties = [...properties].sort((a, b) => {
         if (a.featured && !b.featured) return -1;
@@ -54,6 +54,8 @@ export function PortfolioGallery({ properties }: { properties: Property[] }) {
                     ))}
                 </div>
             </Section>
+
+            {children}
 
             <section className="py-16 md:py-24 border-t border-neutral-800 mt-16">
                 <div className="max-w-2xl mx-auto text-center px-4">
