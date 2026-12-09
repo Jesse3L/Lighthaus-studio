@@ -45,7 +45,11 @@ export async function POST(req: Request) {
   }
 
   // Honeypot: real visitors never fill this hidden field.
-  if (clean(data.company_website)) {
+  // company_website is the old field name, still accepted from cached pages.
+  const trap = clean(data.lh_hp_x7) || clean(data.company_website)
+  if (trap) {
+    // Logged so a real visitor caught by mistake can be recovered from Vercel logs.
+    console.warn('quote: honeypot filled, not forwarded', JSON.stringify({ trap, name: clean(data.name), email: clean(data.email), city: clean(data.city) }))
     return NextResponse.json({ ok: true })
   }
 
