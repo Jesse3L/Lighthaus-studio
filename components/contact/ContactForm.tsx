@@ -82,11 +82,13 @@ export function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5" noValidate={false}>
-      {/* Honeypot — hidden from people, filled by bots */}
+      {/* Honeypot: hidden from people, filled by bots. The name and label avoid
+          words like "company" or "website" so browser autofill never fills it for a
+          real visitor (that would silently drop their request). */}
       <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
         <label>
-          Company website
-          <input type="text" name="company_website" tabIndex={-1} autoComplete="off" />
+          Leave this empty
+          <input type="text" name="lh_hp_x7" tabIndex={-1} autoComplete="new-password" defaultValue="" />
         </label>
       </div>
 
