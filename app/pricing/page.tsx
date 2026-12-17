@@ -13,12 +13,12 @@ const [BASE, PRO, ULTIMATE] = PACKAGES
 
 const COMPARE_ROWS: { label: string; values: [string, string, string] }[] = [
     { label: "Edited HDR photos", values: ["20 to 25", "25 to 30", "25 to 30"] },
-    { label: "Drone aerials (FAA Part 107)", values: ["", "Included", "Included"] },
-    { label: "Matterport 3D tour", values: ["", "Included", "Included"] },
-    { label: "2D floor plan", values: ["", "Included", "Included"] },
-    { label: "60 to 90 second walkthrough video", values: ["", "", "Included"] },
-    { label: "Vertical cut for Reels and TikTok", values: ["", "", "Included"] },
-    { label: "Delivery", values: [`Photos in ${TURNAROUND.photos}`, `Photos ${TURNAROUND.photos}, tour ${TURNAROUND.videoAndTours}`, `Photos ${TURNAROUND.photos}, video ${TURNAROUND.videoAndTours}`] },
+    { label: "Drone aerials (FAA Part 107)", values: ["No", "Yes", "Yes"] },
+    { label: "Matterport 3D tour", values: ["No", "Yes", "Yes"] },
+    { label: "2D floor plan", values: ["No", "Yes", "Yes"] },
+    { label: "60 to 90 second walkthrough video", values: ["No", "No", "Yes"] },
+    { label: "Vertical cut for Reels and TikTok", values: ["No", "No", "Yes"] },
+    { label: "Delivery", values: [`Photos in ${TURNAROUND.photos}`, `Photos ${TURNAROUND.photos}, 3D tour ${TURNAROUND.videoAndTours}`, `Photos ${TURNAROUND.photos}, video ${TURNAROUND.videoAndTours}`] },
 ]
 
 function PackageComparison() {
@@ -43,16 +43,16 @@ function PackageComparison() {
                     </p>
                 </div>
 
-                <div className="overflow-x-auto rounded-xl border border-neutral-800">
-                    <table className="w-full min-w-[30rem] text-left text-sm">
+                <div className="self-start overflow-hidden rounded-xl border border-neutral-800">
+                    <table className="w-full text-left text-xs sm:text-sm">
                         <caption className="sr-only">Real estate photography packages compared</caption>
                         <thead className="bg-neutral-950 text-neutral-50">
                             <tr>
-                                <th scope="col" className="p-4 font-semibold">Package</th>
+                                <th scope="col" className="p-2.5 font-semibold sm:p-4">Package</th>
                                 {[BASE, PRO, ULTIMATE].map((p) => (
-                                    <th key={p.name} scope="col" className="p-4 font-semibold">
+                                    <th key={p.name} scope="col" className="p-2.5 font-semibold sm:p-4">
                                         {p.name}
-                                        <span className="block font-wide text-lg">${p.price}</span>
+                                        <span className="block font-wide text-base sm:text-lg">${p.price}</span>
                                     </th>
                                 ))}
                             </tr>
@@ -60,9 +60,9 @@ function PackageComparison() {
                         <tbody className="divide-y divide-neutral-800 text-neutral-300">
                             {COMPARE_ROWS.map((row) => (
                                 <tr key={row.label}>
-                                    <th scope="row" className="p-4 font-medium text-neutral-200">{row.label}</th>
+                                    <th scope="row" className="p-2.5 font-medium text-neutral-200 sm:p-4">{row.label}</th>
                                     {row.values.map((v, i) => (
-                                        <td key={i} className="p-4">{v || <span aria-label="Not included" className="text-neutral-500">Not included</span>}</td>
+                                        <td key={i} className={`p-2.5 sm:p-4 ${v === "No" ? "text-neutral-400" : ""}`}>{v}</td>
                                     ))}
                                 </tr>
                             ))}
