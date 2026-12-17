@@ -3,31 +3,54 @@ import type { Guide } from "./types";
 export const guide: Guide = {
   slug: "how-much-does-real-estate-photography-cost",
   title: "How much does real estate photography cost in West Texas and eastern New Mexico?",
-  metaTitle: "How Much Does Real Estate Photography Cost? (2026)",
+  metaTitle: "Real Estate Photography Pricing: What It Costs in 2026",
   metaDescription:
-    "What real estate photography costs in Lubbock, Clovis, Amarillo, and the South Plains: package prices, what drives the price up, and which add-ons are worth paying for.",
+    "Real estate photography pricing with real numbers: packages from $199 to $350, what a 3D tour, drone, and video add, and what changes a quote in West Texas.",
   excerpt:
     "A straight answer on what listing photos, drone, 3D tours, and video cost in our market, what changes the price, and how to pick the right package for a listing.",
   targetKeyword: "how much does real estate photography cost",
   audience: "agents",
   published: "2026-11-24",
-  updated: "2026-11-24",
-  readingMinutes: 6,
+  updated: "2026-12-17",
+  readingMinutes: 7,
   intro: [
     "Real estate photography pricing gets confusing fast because every photographer bundles things differently. One quote looks cheap until you add drone and a floor plan. Another looks expensive but includes everything.",
     "Here's how pricing works for listings around Lubbock, Clovis, Portales, Muleshoe, and Amarillo, using our own published packages as the example so you can compare apples to apples.",
   ],
   sections: [
     {
-      h2: "Typical package prices",
+      h2: "Real estate photography packages and prices",
       paragraphs: [
         "For a standard single-family home, our packages run from $199 to $350. Most agents in our market book the middle option because it covers what remote buyers want to see.",
+        "These are flat package prices, not hourly rates and not a price per square foot. Larger homes, acreage, and multi-building properties are quoted up front, so you know the total before you book.",
       ],
       bullets: [
         "Base, $199: 20–25 edited HDR photos, every key room and the exterior, MLS-ready files in 48 hours",
         "Pro, $275: everything in Base plus 25–30 photos, drone aerials, a Matterport 3D tour, and a 2D floor plan",
         "Ultimate, $350: everything in Pro plus a 60–90 second walkthrough video with a vertical cut for social",
         "Commercial: from $250, quoted on size and scope",
+      ],
+    },
+    {
+      h2: "What 3D and 360 tours cost",
+      paragraphs: [
+        "A 3D tour is the walk-through, 360 degree view buyers can move around in on their phone. Ours are Matterport scans captured on a Pro3, and they come in the Pro package at $275 along with 25 to 30 photos, drone aerials, and a 2D floor plan made from the same scan.",
+        "That bundle matters when you compare quotes. A 3D tour priced on its own still needs photos for the MLS, and the floor plan may be a separate line item. Ask what the tour price includes before you compare it to a package.",
+        "Ultimate at $350 adds a 60 to 90 second walkthrough video with a vertical cut for social. Tours and video are delivered within 72 hours; photos from the same visit arrive within 48 hours, so you can list before the tour is ready.",
+      ],
+    },
+    {
+      h2: "Add-on prices",
+      paragraphs: [
+        "Add-ons are priced per item so you only pay for what the listing needs.",
+      ],
+      bullets: [
+        "Virtual staging: $35 per photo",
+        "Twilight edit: $25 per photo",
+        "Amenities like a pool or gym: $50",
+        "Rush, same-day delivery: $75",
+        "Walkthrough video added to another shoot: from $150",
+        "Teams and brokerages: 10–15% off bulk and multi-property work",
       ],
     },
     {
@@ -77,6 +100,14 @@ export const guide: Guide = {
     {
       q: "What's the cheapest way to get good listing photos?",
       a: "A basic photo-only package. Ours starts at $199 for 20–25 edited HDR photos delivered in 48 hours.",
+    },
+    {
+      q: "How much does a 3D real estate tour cost?",
+      a: "A Matterport 3D tour is included in the Pro package at $275, together with 25–30 edited photos, drone aerials, and a 2D floor plan from the scan. Larger homes are quoted up front.",
+    },
+    {
+      q: "Do you charge per square foot?",
+      a: "No. Pricing is by package. Most homes fit the listed price, and larger homes, acreage, or multiple buildings get a single quote before the shoot.",
     },
     {
       q: "Do teams and brokerages get a discount?",
