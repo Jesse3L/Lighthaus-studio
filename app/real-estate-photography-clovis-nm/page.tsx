@@ -3,16 +3,16 @@ import Link from "next/link";
 import { NearbyAreas } from "@/components/shared/NearbyAreas";
 
 const DESCRIPTION =
-  "Clovis NM real estate photographer for agents, hosts, and landlords. HDR photos, drone, Matterport 3D tours, and video. No travel fee in Clovis or Portales.";
+  "Listing photos, drone, Matterport 3D tours, and video for Clovis, Portales, and Cannon AFB. Packages $199 to $350 with no travel fee. Photos back in 48 hours.";
 
 export const metadata: Metadata = {
-  title: "Real Estate Photographer Clovis NM | Lighthaus Studio",
+  title: "Real Estate Photographer Clovis NM | Photos in 48 Hours",
   description: DESCRIPTION,
   alternates: {
     canonical: "/real-estate-photography-clovis-nm",
   },
   openGraph: {
-    title: "Real Estate Photographer Clovis NM | Lighthaus Studio",
+    title: "Real Estate Photographer Clovis NM | Photos in 48 Hours",
     description: DESCRIPTION,
     type: "website",
   },

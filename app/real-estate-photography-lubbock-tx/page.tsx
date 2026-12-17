@@ -9,14 +9,14 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Real Estate Photographer Lubbock TX | Lighthaus Studio",
-  description: "Lubbock real estate photographer for agents, hosts, and landlords. HDR photos, drone, Matterport 3D tours, and video. Photos in 48 hours, packages from $199.",
+  title: "Real Estate Photographer Lubbock TX | Photos in 48 Hours",
+  description: "Listing photos, drone, Matterport 3D tours, and video for Lubbock agents. Packages $199 to $350, no travel fee anywhere in Lubbock, photos back in 48 hours.",
   alternates: {
     canonical: "/real-estate-photography-lubbock-tx",
   },
   openGraph: {
-    title: "Real Estate Photographer Lubbock TX | Lighthaus Studio",
-    description: "Lubbock real estate photographer for agents, hosts, and landlords. HDR photos, drone, Matterport 3D tours, and video. Photos in 48 hours, packages from $199.",
+    title: "Real Estate Photographer Lubbock TX | Photos in 48 Hours",
+    description: "Listing photos, drone, Matterport 3D tours, and video for Lubbock agents. Packages $199 to $350, no travel fee anywhere in Lubbock, photos back in 48 hours.",
     type: "website",
   },
 };

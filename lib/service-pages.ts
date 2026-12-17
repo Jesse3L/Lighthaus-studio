@@ -100,9 +100,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     navLabel: "Matterport 3D tours",
     serviceType: "3D Virtual Tour",
     photo: "matterport",
-    metaTitle: "Matterport 3D Tours Lubbock TX & Clovis NM | Lighthaus",
+    metaTitle: "Matterport Photographer in Lubbock & Clovis | 3D Tours",
     metaDescription:
-      "Matterport 3D virtual tours and 2D floor plans for listings in Lubbock, Clovis, Amarillo, Cannon AFB, and Muleshoe. Captured on a Pro3, delivered in 72 hours.",
+      "Matterport 3D tours and floor plans in Lubbock, Clovis, and Amarillo, scanned on a Pro3. Included with photos and drone in the $275 Pro package.",
     eyebrow: "3D virtual tours and floor plans",
     h1: "Matterport 3D tours in Lubbock, Clovis, and Amarillo",
     intro: [
@@ -142,6 +142,26 @@ export const SERVICE_PAGES: ServicePage[] = [
           "If you're curious how the two compare on a real listing, there's a walkable sample tour on our home page.",
         ],
       },
+      {
+        h2: "What a Matterport tour costs",
+        paragraphs: [
+          "The 3D tour comes in the Pro package at $275, together with 25 to 30 edited photos, drone aerials, and a 2D floor plan from the same scan. Ultimate at $350 adds a 60 to 90 second walkthrough video. For commercial buildings, Commercial Premier starts at $350 and includes the scan.",
+          "Larger homes and commercial spaces are quoted on square footage before you book. There is no travel fee in Lubbock or Plainview, or within 60 miles of Clovis or Muleshoe.",
+        ],
+      },
+      {
+        h2: "Getting a house ready for a scan",
+        paragraphs: [
+          "A Matterport scan sees the whole room at once, so there is no hiding a pile of laundry behind the camera. A few things make the tour look its best:",
+        ],
+        bullets: [
+          "Turn on every light and open the blinds",
+          "Open interior doors, including closets you want shown",
+          "Turn off ceiling fans so they don't blur",
+          "Clear counters, bathroom vanities, and the floor",
+          "Plan for people and pets to be out of the house during the scan",
+        ],
+      },
     ],
     pricing: "residential",
     faqs: [
@@ -151,11 +171,15 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "How much does a Matterport tour cost?",
-        a: "A Matterport 3D tour and floor plan are included in the Pro package, which starts at $275 with 25–30 photos and drone aerials. Larger homes are quoted up front.",
+        a: "A Matterport 3D tour and floor plan are included in the Pro package, which starts at $275 with 25 to 30 photos and drone aerials. Larger homes are quoted up front.",
+      },
+      {
+        q: "Is a Matterport tour the same as a 360 tour?",
+        a: "It's a 360 tour you can walk through. A basic 360 photo lets a buyer spin in place in one spot. A Matterport tour links every spot in the house, so buyers move room to room, see a dollhouse view, and measure walls.",
       },
       {
         q: "How long does the scan take?",
-        a: "For most homes, the scan fits inside the same 60–90 minute visit as the photos, drone, and video. Larger homes take a little longer, and we'll tell you when you book.",
+        a: "For most homes, the scan fits inside the same 60 to 90 minute visit as the photos, drone, and video. Larger homes take a little longer, and we'll tell you when you book.",
       },
       {
         q: "Can the tour go on the MLS?",
@@ -167,7 +191,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: ["drone-photography-lubbock-tx-clovis-nm", "real-estate-video-lubbock-tx-clovis-nm", "real-estate-photography-cannon-afb-nm", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
-    updated: "2026-12-04",
+    updated: "2026-12-17",
   },
   {
     slug: "real-estate-video-lubbock-tx-clovis-nm",
@@ -176,7 +200,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     photo: "video",
     metaTitle: "Real Estate Video Lubbock TX & Clovis NM | Lighthaus",
     metaDescription:
-      "Real estate walkthrough video in Lubbock, Clovis, and the South Plains. 60–90 second cinematic cuts with drone footage, plus a vertical version for Reels and TikTok.",
+      "Real estate walkthrough video in Lubbock, Clovis, and the South Plains. 60 to 90 second cinematic cuts with drone footage, plus a vertical version for Reels and TikTok.",
     eyebrow: "Listing video",
     h1: "Real estate video for listings in Lubbock and Clovis",
     intro: [
@@ -190,7 +214,7 @@ export const SERVICE_PAGES: ServicePage[] = [
           "We keep listing videos short on purpose. Most people watch the first 20 seconds on their phone with the sound off, so the strongest shots go up front and the pacing stays tight.",
         ],
         bullets: [
-          "60–90 second horizontal cut for the MLS, YouTube, and your website",
+          "60 to 90 second horizontal cut for the MLS, YouTube, and your website",
           "Vertical 9:16 cut for Reels, TikTok, and Stories",
           "Stabilized interior footage and 4K drone footage",
           "Licensed music and clean titles with the address",
@@ -228,11 +252,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     navLabel: "Commercial photography",
     serviceType: "Commercial Real Estate Photography",
     photo: "hdr",
-    metaTitle: "Commercial Photography Lubbock TX & Clovis NM | Lighthaus",
+    metaTitle: "Commercial Photography Lubbock TX | From $250, Drone, 3D",
     metaDescription:
-      "Commercial real estate photography in Lubbock, Clovis, and Amarillo: offices, retail, restaurants, industrial, and multifamily. Drone, 3D tours, and 48-hour delivery.",
+      "Commercial photography in Lubbock for offices, retail, restaurants, and shops. From $250 with a floor plan, $350 with drone and a 3D tour. Photos in 48 hours.",
     eyebrow: "Commercial real estate and business photography",
-    h1: "Commercial real estate photography in Lubbock, Clovis, and Amarillo",
+    h1: "Commercial photography in Lubbock, Clovis, and Amarillo",
     intro: [
       "Commercial listings get judged on different things than houses. A tenant rep wants to see the layout, ceiling height, loading, parking, and signage visibility. An investor wants the roof, the lot, and the traffic count corner. We plan commercial shoots around those questions.",
       "We photograph offices, retail centers, restaurants, shops and metal buildings, multifamily, and builder inventory across Lubbock, Clovis, Portales, Amarillo, and the towns in between.",
@@ -263,6 +287,20 @@ export const SERVICE_PAGES: ServicePage[] = [
           "Restaurants, clinics, salons, and storefronts use the same skills: straight lines, accurate color, and bright, honest interiors. Good photos of your space help your Google listing and website do their job.",
         ],
       },
+      {
+        h2: "Commercial photography pricing",
+        paragraphs: [
+          "Commercial Basic starts at $250: interior and exterior photos, HDR editing, a floor plan, and web and MLS-ready files in 48 hours. Commercial Premier starts at $350 and adds drone photography, a Matterport 3D tour, detail shots of signage and finishes, and priority scheduling.",
+          "Because a 2,000 square foot office and a 40,000 square foot warehouse are different jobs, every commercial project gets a written quote on size and scope before you book. Walkthrough video starts at $150 and twilight photos run $100 to $200.",
+        ],
+      },
+      {
+        h2: "How a commercial shoot works in Lubbock",
+        paragraphs: [
+          "Send the address, the rough square footage, and what the photos are for: a lease listing, a sale, a website, or a Google profile. You get a quote back with the total, and there is no travel fee anywhere in Lubbock.",
+          "We schedule around the business. Restaurants and retail usually shoot before opening or after closing, so the space is empty and the lighting is under control. Photos are delivered within 48 hours, and 3D tours and video within 72 hours.",
+        ],
+      },
     ],
     pricing: "commercial",
     faqs: [
@@ -271,12 +309,16 @@ export const SERVICE_PAGES: ServicePage[] = [
         a: "Commercial Basic starts at $250 and Commercial Premier, with drone and a Matterport tour, starts at $350. Every commercial project is quoted on size and scope before you book.",
       },
       {
+        q: "Is there a travel fee for commercial shoots in Lubbock?",
+        a: "No. There is no travel fee anywhere in Lubbock or Plainview, or within 60 miles of Clovis or Muleshoe. Farther towns get a flat fee, quoted before you book.",
+      },
+      {
         q: "Can you shoot after business hours?",
         a: "Yes. For restaurants, retail, and offices we often shoot early in the morning or after closing so the space is empty and the lighting is controlled.",
       },
       {
         q: "Do you offer discounts for brokerages with several listings?",
-        a: "Yes. Teams and brokerages get 10–15% off bulk and multi-property work.",
+        a: "Yes. Teams and brokerages get 10 to 15% off bulk and multi-property work.",
       },
       {
         q: "Can you photograph a business for its website and Google profile?",
@@ -284,7 +326,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
     ],
     related: ["drone-photography-lubbock-tx-clovis-nm", "matterport-3d-tours-lubbock-tx-clovis-nm", "photography-for-real-estate-agents", "real-estate-photography-lubbock-tx", "real-estate-photography-clovis-nm", "real-estate-photography-amarillo-tx"],
-    updated: "2026-11-24",
+    updated: "2026-12-17",
   },
   {
     slug: "rental-property-photography-lubbock-tx-clovis-nm",
@@ -337,7 +379,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     faqs: [
       {
         q: "How much do rental property photos cost?",
-        a: "Most rent houses fit in the Base package, which starts at $199 for 20–25 edited photos. Property managers and investors with several units get volume pricing.",
+        a: "Most rent houses fit in the Base package, which starts at $199 for 20 to 25 edited photos. Property managers and investors with several units get volume pricing.",
       },
       {
         q: "Do you photograph Airbnbs and VRBOs?",
@@ -376,14 +418,14 @@ export const SERVICE_PAGES: ServicePage[] = [
         bullets: [
           "Send the address, approximate square footage, and the services you want",
           "We confirm a time, usually within one business day, and send a prep checklist for the seller",
-          "One 60–90 minute visit covers photos, drone, the 3D scan, and video",
+          "One 60 to 90 minute visit covers photos, drone, the 3D scan, and video",
           "You get a private gallery with MLS-sized and full-resolution files in 48 hours",
         ],
       },
       {
         h2: "Team and brokerage pricing",
         paragraphs: [
-          "Teams and brokerages that send us steady work get 10–15% off bulk and multi-property shoots. We can also build co-branded property pages that agents can share with sellers.",
+          "Teams and brokerages that send us steady work get 10 to 15% off bulk and multi-property shoots. We can also build co-branded property pages that agents can share with sellers.",
           "Several of our partner agents have their own pages on this site with every listing we've shot for them. It gives sellers a quick look at how their home will be marketed.",
         ],
       },
@@ -402,7 +444,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "Do you offer discounts for teams?",
-        a: "Yes. Teams and brokerages get 10–15% off bulk and multi-property work. Reach out and we'll set up pricing for your group.",
+        a: "Yes. Teams and brokerages get 10 to 15% off bulk and multi-property work. Reach out and we'll set up pricing for your group.",
       },
       {
         q: "Will the photos meet MLS requirements?",

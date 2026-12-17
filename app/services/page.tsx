@@ -242,7 +242,7 @@ export default async function ServicesPage() {
                         { href: "/airbnb-photography-lubbock-tx-clovis-nm", title: "Airbnb & VRBO photography", body: "Hero shots, amenity details, and twilight exteriors that win the click in search results." },
                         { href: "/rental-property-photography-lubbock-tx-clovis-nm", title: "Rental property photography", body: "Fast, honest photos for rent houses, duplexes, and apartments, with volume pricing for landlords." },
                         { href: "/commercial-photography-lubbock-tx-clovis-nm", title: "Commercial photography", body: "Offices, retail, restaurants, shops, and multifamily, with drone and 3D options." },
-                        { href: "/photography-for-real-estate-agents", title: "For agents & brokerages", body: "Easy booking, 48-hour delivery, and 10–15% off for teams with steady volume." },
+                        { href: "/photography-for-real-estate-agents", title: "For agents & brokerages", body: "Easy booking, 48-hour delivery, and 10 to 15% off for teams with steady volume." },
                     ].map((c) => (
                         <li key={c.href} className="bg-neutral-900">
                             <Link href={c.href} className="block h-full p-7 hover:bg-neutral-950">
