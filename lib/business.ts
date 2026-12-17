@@ -12,7 +12,7 @@ export const BUSINESS = {
   email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || "natalie@lighthausstudio.com",
   homeBase: { city: "Muleshoe", state: "TX", zip: "79347", county: "Bailey County" },
   geo: { lat: 34.2265, lng: -102.7238 },
-  hours: "Mon–Fri, 9am–6pm",
+  hours: "Mon to Fri, 9am to 6pm",
   social: {
     instagram: "https://www.instagram.com/thelighthausstudio",
     facebook: "https://www.facebook.com/lighthausstudio",
@@ -29,7 +29,7 @@ export const PACKAGES = [
     price: 199,
     summary: "Standard listings that need clean, complete coverage.",
     features: [
-      "20–25 edited HDR listing photos",
+      "20 to 25 edited HDR listing photos",
       "Every key room plus exterior fronts",
       "Blue-sky replacement where it's needed",
       "MLS-sized and print-ready files",
@@ -43,7 +43,7 @@ export const PACKAGES = [
     summary: "Most-booked. Gives remote buyers the whole picture.",
     features: [
       "Everything in Base",
-      "25–30 edited photos",
+      "25 to 30 edited photos",
       "FAA Part 107 drone aerials",
       "Matterport 3D walkthrough",
       "2D floor plan from the scan",
@@ -55,7 +55,7 @@ export const PACKAGES = [
     summary: "Premium listings, acreage, and agents building a brand.",
     features: [
       "Everything in Pro",
-      "60–90 second cinematic walkthrough video",
+      "60 to 90 second cinematic walkthrough video",
       "Drone and interior video footage",
       "Vertical cut for Reels and TikTok",
       "Video delivered within 72 hours",

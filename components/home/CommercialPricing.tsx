@@ -18,8 +18,8 @@ const TIERS = [
 
 const ADD_ONS = [
   { name: 'Walkthrough video', price: 'From $150' },
-  { name: 'Twilight photos', price: '$100–$200' },
-  { name: 'Teams and brokerages', price: '10–15% off bulk and multi-property work' },
+  { name: 'Twilight photos', price: '$100 to $200' },
+  { name: 'Teams and brokerages', price: '10 to 15% off bulk and multi-property work' },
 ]
 
 export function CommercialPricing() {

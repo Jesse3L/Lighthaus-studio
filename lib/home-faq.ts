@@ -5,7 +5,7 @@ export type Faq = { q: string; a: string }
 export const HOME_FAQS: Faq[] = [
   {
     q: "What's included in a basic real estate photo shoot?",
-    a: `The Base package covers every key room and the exterior fronts with 20–25 edited HDR photos, blue-sky replacement where it's needed, and MLS-sized files. It starts at $${STARTING_PRICE}.`,
+    a: `The Base package covers every key room and the exterior fronts with 20 to 25 edited HDR photos, blue-sky replacement where it's needed, and MLS-sized files. It starts at $${STARTING_PRICE}.`,
   },
   {
     q: "How does pricing work?",

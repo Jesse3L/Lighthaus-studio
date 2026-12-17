@@ -171,7 +171,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "How much does a Matterport tour cost?",
-        a: "A Matterport 3D tour and floor plan are included in the Pro package, which starts at $275 with 25–30 photos and drone aerials. Larger homes are quoted up front.",
+        a: "A Matterport 3D tour and floor plan are included in the Pro package, which starts at $275 with 25 to 30 photos and drone aerials. Larger homes are quoted up front.",
       },
       {
         q: "Is a Matterport tour the same as a 360 tour?",
@@ -179,7 +179,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "How long does the scan take?",
-        a: "For most homes, the scan fits inside the same 60–90 minute visit as the photos, drone, and video. Larger homes take a little longer, and we'll tell you when you book.",
+        a: "For most homes, the scan fits inside the same 60 to 90 minute visit as the photos, drone, and video. Larger homes take a little longer, and we'll tell you when you book.",
       },
       {
         q: "Can the tour go on the MLS?",
@@ -200,7 +200,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     photo: "video",
     metaTitle: "Real Estate Video Lubbock TX & Clovis NM | Lighthaus",
     metaDescription:
-      "Real estate walkthrough video in Lubbock, Clovis, and the South Plains. 60–90 second cinematic cuts with drone footage, plus a vertical version for Reels and TikTok.",
+      "Real estate walkthrough video in Lubbock, Clovis, and the South Plains. 60 to 90 second cinematic cuts with drone footage, plus a vertical version for Reels and TikTok.",
     eyebrow: "Listing video",
     h1: "Real estate video for listings in Lubbock and Clovis",
     intro: [
@@ -214,7 +214,7 @@ export const SERVICE_PAGES: ServicePage[] = [
           "We keep listing videos short on purpose. Most people watch the first 20 seconds on their phone with the sound off, so the strongest shots go up front and the pacing stays tight.",
         ],
         bullets: [
-          "60–90 second horizontal cut for the MLS, YouTube, and your website",
+          "60 to 90 second horizontal cut for the MLS, YouTube, and your website",
           "Vertical 9:16 cut for Reels, TikTok, and Stories",
           "Stabilized interior footage and 4K drone footage",
           "Licensed music and clean titles with the address",
@@ -318,7 +318,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "Do you offer discounts for brokerages with several listings?",
-        a: "Yes. Teams and brokerages get 10–15% off bulk and multi-property work.",
+        a: "Yes. Teams and brokerages get 10 to 15% off bulk and multi-property work.",
       },
       {
         q: "Can you photograph a business for its website and Google profile?",
@@ -379,7 +379,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     faqs: [
       {
         q: "How much do rental property photos cost?",
-        a: "Most rent houses fit in the Base package, which starts at $199 for 20–25 edited photos. Property managers and investors with several units get volume pricing.",
+        a: "Most rent houses fit in the Base package, which starts at $199 for 20 to 25 edited photos. Property managers and investors with several units get volume pricing.",
       },
       {
         q: "Do you photograph Airbnbs and VRBOs?",
@@ -418,14 +418,14 @@ export const SERVICE_PAGES: ServicePage[] = [
         bullets: [
           "Send the address, approximate square footage, and the services you want",
           "We confirm a time, usually within one business day, and send a prep checklist for the seller",
-          "One 60–90 minute visit covers photos, drone, the 3D scan, and video",
+          "One 60 to 90 minute visit covers photos, drone, the 3D scan, and video",
           "You get a private gallery with MLS-sized and full-resolution files in 48 hours",
         ],
       },
       {
         h2: "Team and brokerage pricing",
         paragraphs: [
-          "Teams and brokerages that send us steady work get 10–15% off bulk and multi-property shoots. We can also build co-branded property pages that agents can share with sellers.",
+          "Teams and brokerages that send us steady work get 10 to 15% off bulk and multi-property shoots. We can also build co-branded property pages that agents can share with sellers.",
           "Several of our partner agents have their own pages on this site with every listing we've shot for them. It gives sellers a quick look at how their home will be marketed.",
         ],
       },
@@ -444,7 +444,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "Do you offer discounts for teams?",
-        a: "Yes. Teams and brokerages get 10–15% off bulk and multi-property work. Reach out and we'll set up pricing for your group.",
+        a: "Yes. Teams and brokerages get 10 to 15% off bulk and multi-property work. Reach out and we'll set up pricing for your group.",
       },
       {
         q: "Will the photos meet MLS requirements?",

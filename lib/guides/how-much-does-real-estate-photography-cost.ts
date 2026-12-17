@@ -25,9 +25,9 @@ export const guide: Guide = {
         "These are flat package prices, not hourly rates and not a price per square foot. Larger homes, acreage, and multi-building properties are quoted up front, so you know the total before you book.",
       ],
       bullets: [
-        "Base, $199: 20–25 edited HDR photos, every key room and the exterior, MLS-ready files in 48 hours",
-        "Pro, $275: everything in Base plus 25–30 photos, drone aerials, a Matterport 3D tour, and a 2D floor plan",
-        "Ultimate, $350: everything in Pro plus a 60–90 second walkthrough video with a vertical cut for social",
+        "Base, $199: 20 to 25 edited HDR photos, every key room and the exterior, MLS-ready files in 48 hours",
+        "Pro, $275: everything in Base plus 25 to 30 photos, drone aerials, a Matterport 3D tour, and a 2D floor plan",
+        "Ultimate, $350: everything in Pro plus a 60 to 90 second walkthrough video with a vertical cut for social",
         "Commercial: from $250, quoted on size and scope",
       ],
     },
@@ -50,7 +50,7 @@ export const guide: Guide = {
         "Amenities like a pool or gym: $50",
         "Rush, same-day delivery: $75",
         "Walkthrough video added to another shoot: from $150",
-        "Teams and brokerages: 10–15% off bulk and multi-property work",
+        "Teams and brokerages: 10 to 15% off bulk and multi-property work",
       ],
     },
     {
@@ -99,11 +99,11 @@ export const guide: Guide = {
   faqs: [
     {
       q: "What's the cheapest way to get good listing photos?",
-      a: "A basic photo-only package. Ours starts at $199 for 20–25 edited HDR photos delivered in 48 hours.",
+      a: "A basic photo-only package. Ours starts at $199 for 20 to 25 edited HDR photos delivered in 48 hours.",
     },
     {
       q: "How much does a 3D real estate tour cost?",
-      a: "A Matterport 3D tour is included in the Pro package at $275, together with 25–30 edited photos, drone aerials, and a 2D floor plan from the scan. Larger homes are quoted up front.",
+      a: "A Matterport 3D tour is included in the Pro package at $275, together with 25 to 30 edited photos, drone aerials, and a 2D floor plan from the scan. Larger homes are quoted up front.",
     },
     {
       q: "Do you charge per square foot?",
@@ -111,7 +111,7 @@ export const guide: Guide = {
     },
     {
       q: "Do teams and brokerages get a discount?",
-      a: "Yes. Teams and brokerages get 10–15% off bulk and multi-property work.",
+      a: "Yes. Teams and brokerages get 10 to 15% off bulk and multi-property work.",
     },
     {
       q: "Who pays for listing photos, the agent or the seller?",
