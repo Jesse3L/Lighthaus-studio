@@ -94,7 +94,7 @@ export function Footer() {
       </div>
       <div className="border-t border-neutral-800">
         <p className="container-custom py-6 text-xs text-neutral-500">
-          &copy; {new Date().getFullYear()} Lighthaus Studio. Real estate photography in Clovis NM, Lubbock TX, and Eastern New Mexico.
+          &copy; {new Date().getFullYear()} Lighthaus Studio. Real estate photography in Clovis NM, Lubbock TX, and Eastern New Mexico. Website by{" "}<a href="https://www.bizbldrr.com/" className="underline underline-offset-2" style={{ color: "inherit" }}>Biz Bldrr</a>.
         </p>
       </div>
     </footer>
